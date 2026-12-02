@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#f4f4f5;color:#18181b;font:13.5px/1.4 "Source Sans Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+.num{font-variant-numeric:tabular-nums}.mut{color:#52525b}
+.wrap{display:flex;flex-direction:column;gap:12px;padding:2px}
+.card{background:#fff;border:1px solid #e4e4e7;border-radius:12px;padding:14px 16px}
+h3{margin:0 0 10px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:#52525b;font-weight:600}
+.sl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sl label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:2px}.sl small{display:block;color:#52525b;margin-bottom:6px;min-height:34px}
+input[type=range]{width:100%;accent-color:#18181b}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid #f4f4f5}.row:last-child{border:0}
+.row b{font-size:20px;font-weight:600}.d{min-width:70px;text-align:right;font-size:12px;font-weight:600;color:#52525b}
+.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}.tag{font-size:11px;padding:2px 9px;border-radius:99px;border:1px solid #18181b;font-weight:600}.tag.k{background:#18181b;color:#fff}
+.mix{display:flex;height:14px;border-radius:5px;overflow:hidden;background:#e4e4e7;margin:2px 0 12px}.mix i{display:block;height:100%}
+.verdict{background:#18181b;color:#fff;border-radius:12px;padding:12px 16px;font-size:14.5px}
+button{font:inherit;border:1px solid #d4d4d8;background:#fff;border-radius:8px;padding:4px 12px;cursor:pointer}button:hover{border-color:#18181b}
+canvas{width:100%;height:230px;display:block}
+@media(max-width:800px){.sl,.cmp{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<div class="card"><div class="hd"><h3>Change a rule</h3><span><button data-p="strict">Be stricter</button> <button data-p="fast">Be faster</button> <button id="rs">Reset to today's rules</button></span></div>
+ <div class="mut" style="margin-bottom:10px"><b>How to use:</b> 1) pick a preset or move a slider · 2) read the dark sentence below · 3) compare the two cards. Nothing here changes your live rules.</div>
+ <div class="sl">
+  <div><label>Flag unusual numbers above <span class="num" id="v-an"></span></label><small>How far from a customer's normal spending before the numbers alone raise a flag.</small><input type="range" id="an" min="0.1" max="0.9" step="0.05"></div>
+  <div><label>Ask a person when Jev is less sure than <span class="num" id="v-cf"></span></label><small>Higher means more cases go to your team. Lower means Jev decides more alone.</small><input type="range" id="cf" min="0" max="0.8" step="0.05"></div>
+  <div><label>Act on its own only when sure at least <span class="num" id="v-ca"></span></label><small>Approving or blocking without a person needs at least this confidence.</small><input type="range" id="ca" min="0.1" max="0.9" step="0.05"></div>
+ </div></div>
+<div class="verdict" id="verdict"></div>
+<div class="cmp"><div class="card"><div class="hd"><h3>Today's rules</h3><span class="tag">current</span></div><div class="mix" id="mix0"></div><div id="c0"></div></div>
+ <div class="card"><div class="hd"><h3>Your what-if</h3><span class="tag k">proposed</span></div><div class="mix" id="mix1"></div><div id="c1"></div></div></div>
+<div class="card"><h3>Fraud missed against team workload</h3><canvas id="cv"></canvas><div class="mut" style="margin-top:4px">Each dot on the line is a different "ask a person" setting. Further left means less work for your team, lower means less fraud slips through. Today's rules (hollow) and your what-if (solid) are marked.</div></div>
+<div class="mut">Based on 5,000 synthetic payments with about 2% fraud. Results change with real data; the point is to see which way each rule pushes.</div>
+</div>
+<script>
+const CFG=__CFG__;
+/*ENGINE*/
+const N=5000;R=seeded(42);
+const D=[];for(let i=0;i<N;i++){const a=makeTx('normal');D.push({a,rd:jevReading(a)})}
+R=Math.random;
+function ev(th){const c={approve:0,investigate:0,review:0,block:0};let fc=0,fm=0,lb=0,ld=0,fr=0;
+  for(const d of D){const o=decideW(d.rd,th).o;c[o]++;if(d.a.fraud){fr++;o==='approve'?fm++:fc++}else{if(o==='block')lb++;else if(o==='review'||o==='investigate')ld++}}
+  const ppl=c.review+c.investigate;return{c,auto:(c.approve+c.block)/N,ppl,fc,fm,fr,lb,ld,hrs:ppl*3/60,missPct:fr?fm/fr:0}}
+const T0={...CFG.th},T1={...CFG.th};
+const S=['an','cf','ca'];
+S.forEach(k=>{const e=document.getElementById(k);e.value=T1[k];e.oninput=()=>{T1[k]=+e.value;upd()}});
+const PRE={strict:{an:.35,cf:.45,ca:.6},fast:{an:.65,cf:.1,ca:.3}};
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{Object.assign(T1,PRE[b.dataset.p]);S.forEach(k=>document.getElementById(k).value=T1[k]);S.forEach(k=>document.getElementById('v-'+k).textContent=T1[k].toFixed(2));upd()});
+document.getElementById('rs').onclick=()=>{S.forEach(k=>{T1[k]=T0[k];document.getElementById(k).value=T0[k]});upd()};
+const pc=x=>Math.round(x*100)+'%';
+const ROWS=[['Handled automatically',r=>pc(r.auto),r=>r.auto*100,1,'pts'],['Cases for your team',r=>r.ppl.toLocaleString('en-IN'),r=>r.ppl,-1,''],['Team workload (hours)',r=>r.hrs.toFixed(0)+' h',r=>r.hrs,-1,'h'],
+ ['Fraud stopped or held',r=>r.fr?pc(r.fc/r.fr):'–',r=>r.fr?100*r.fc/r.fr:0,1,'pts'],['Fraud that slipped through',r=>r.fm,r=>r.fm,-1,''],['Good payments blocked',r=>r.lb,r=>r.lb,-1,''],['Good payments delayed',r=>r.ld,r=>r.ld,-1,'']];
+function card(id,r,base){document.getElementById(id).innerHTML=ROWS.map(x=>{let d='';if(base){const v=x[2](r)-x[2](base);if(Math.abs(v)>=.05)d=(v>0?'▲ ':'▼ ')+Math.abs(Math.round(v*10)/10).toLocaleString()+(x[4]?' '+x[4]:'')}return`<div class="row"><span class="mut">${x[0]}</span><b class="num">${x[1](r)}</b><span class="d num">${d}</span></div>`}).join('')}
+function mix(id,r){document.getElementById(id).innerHTML=OUT.map(o=>`<i title="${NAME[o]}" style="width:${100*r.c[o]/N}%;background:${SH[o]}"></i>`).join('')}
+function upd(){const a=ev(T0),b=ev(T1);card('c0',a,null);card('c1',b,a);mix('mix0',a);mix('mix1',b);
+  const same=S.every(k=>T0[k]===T1[k]);
+  const df=b.fm-a.fm,dh=b.hrs-a.hrs,dl=b.ld-a.ld,db=b.lb-a.lb;
+  document.getElementById('verdict').innerHTML=same?'Pick “Be stricter” or “Be faster”, or move a slider, to see what it would have done to the same 5,000 payments.':
+   `With these rules, <b>${Math.abs(df)} ${df<=0?'fewer':'more'}</b> fraud payments slip through, your team works <b>${Math.abs(dh).toFixed(0)} hours ${dh<=0?'less':'more'}</b>, and <b>${Math.abs(dl)} ${dl<=0?'fewer':'more'}</b> good payments are delayed${db?` (${Math.abs(db)} ${db<0?'fewer':'more'} wrongly blocked)`:''}.`;
+  curve(a,b)}
+function curve(a,b){const cv=document.getElementById('cv'),dpr=devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);
+  const pts=[];for(let q=0;q<=.8;q+=.05){const r=ev({...T0,cf:q,an:T1.an,ca:T1.ca});pts.push([r.hrs,r.missPct*100])}
+  const all=pts.concat([[a.hrs,a.missPct*100],[b.hrs,b.missPct*100]]),L=46,B=26,Tp=10,Rr=14,mx=Math.max(...all.map(p=>p[0]))*1.08||1,my=Math.max(5,Math.max(...all.map(p=>p[1]))*1.15);
+  const X=v=>L+(W-L-Rr)*v/mx,Y=v=>Tp+(H-B-Tp)*(1-v/my);c.font='11px system-ui';c.fillStyle='#71717a';c.strokeStyle='#e4e4e7';
+  for(let i=0;i<=3;i++){const y=Tp+(H-B-Tp)*i/3;c.beginPath();c.moveTo(L,y);c.lineTo(W-Rr,y);c.stroke();c.textAlign='right';c.fillText(Math.round(my*(1-i/3))+'%',L-6,y+4)}
+  c.textAlign='center';for(let i=0;i<=4;i++)c.fillText(Math.round(mx*i/4)+' h',L+(W-L-Rr)*i/4,H-8);
+  c.strokeStyle='#a1a1aa';c.lineWidth=2;c.beginPath();pts.forEach((p,i)=>i?c.lineTo(X(p[0]),Y(p[1])):c.moveTo(X(p[0]),Y(p[1])));c.stroke();
+  c.fillStyle='#a1a1aa';pts.forEach(p=>{c.beginPath();c.arc(X(p[0]),Y(p[1]),3,0,7);c.fill()});
+  const mark=(r,solid,lab)=>{c.beginPath();c.arc(X(r.hrs),Y(r.missPct*100),8,0,7);c.lineWidth=2.5;c.strokeStyle='#18181b';if(solid){c.fillStyle='#18181b';c.fill()}else{c.fillStyle='#fff';c.fill();c.stroke()}c.fillStyle='#18181b';c.textAlign='left';c.font='600 12px system-ui';c.fillText(lab,X(r.hrs)+12,Y(r.missPct*100)+(solid?16:-6))};
+  mark(a,false,'today');mark(b,true,'what-if');c.font='11px system-ui';c.fillStyle='#71717a';c.save();c.translate(12,H/2);c.rotate(-Math.PI/2);c.textAlign='center';c.fillText('fraud missed',0,0);c.restore()}
+upd();addEventListener('resize',upd);
+['an','cf','ca'].forEach(k=>{const e=document.getElementById(k),v=document.getElementById('v-'+k),f=()=>v.textContent=(+e.value).toFixed(2);f();e.addEventListener('input',f);document.getElementById('rs').addEventListener('click',f)});
+</script></body></html>

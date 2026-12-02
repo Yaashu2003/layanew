@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#f4f4f5;color:#18181b;font:13.5px/1.4 "Source Sans Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+.num{font-variant-numeric:tabular-nums}.mut{color:#52525b}.wrap{display:flex;flex-direction:column;gap:12px;padding:2px}
+.card{background:#fff;border:1px solid #e4e4e7;border-radius:12px;padding:12px 16px}
+h3{margin:0 0 8px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:#52525b;font-weight:600}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{flex:1}
+button{font:inherit;border:1px solid #d4d4d8;background:#fff;border-radius:8px;padding:6px 14px;cursor:pointer;color:#18181b}button:hover{border-color:#18181b}
+button.on{background:#18181b;color:#fff;border-color:#18181b}
+.clock{font-size:34px;font-weight:600;font-variant-numeric:tabular-nums;min-width:90px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.k{background:#fff;border:1px solid #e4e4e7;border-radius:12px;padding:10px 14px}
+.k span{display:block;color:#52525b;font-size:12px}.k b{font-size:24px;font-weight:600}
+canvas{width:100%;height:260px;display:block}
+.lg{display:flex;gap:16px;flex-wrap:wrap;color:#52525b;font-size:12px;margin-top:6px}.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.feed div{padding:7px 0;border-bottom:1px solid #f4f4f5}.feed div:last-child{border:0}.feed b{display:inline-block;min-width:52px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><div class="wrap">
+<div class="card"><div class="bar"><span class="clock" id="clk">00:00</span><span class="mut">A full day of payments, hour by hour. Press play and watch Jev work.</span><span class="sp"></span>
+ <button data-s="1" class="on">1×</button><button data-s="3">3×</button><button data-s="8">8×</button><button id="skip">Skip to end</button><button id="go" class="on">▶ Play the day</button></div></div>
+<div class="kpis">
+ <div class="k"><span>Payments so far</span><b class="num" id="k-n">0</b></div>
+ <div class="k"><span>Handled automatically</span><b class="num" id="k-a">–</b></div>
+ <div class="k"><span>Sent to your team</span><b class="num" id="k-p">0</b></div>
+ <div class="k"><span>Blocked</span><b class="num" id="k-b">0</b></div>
+ <div class="k"><span>Fraud stopped or held</span><b class="num" id="k-f">–</b></div>
+</div>
+<div class="card"><h3>Payments by hour</h3><canvas id="cv"></canvas>
+ <div class="lg"><span><i style="background:#d4d4d8"></i>Approved</span><span><i style="background:#a1a1aa"></i>Investigated</span><span><i style="background:#52525b"></i>Sent to a person</span><span><i style="background:#09090b"></i>Blocked</span></div></div>
+<div class="card"><h3>Moments worth noticing</h3><div class="feed" id="feed"><div class="mut">They appear here as the day goes on.</div></div></div>
+<div class="mut">Synthetic payments, using your current automation rules. Real days will differ.</div>
+</div>
+<script>
+const CFG=__CFG__;
+/*ENGINE*/
+const $=id=>document.getElementById(id),W24=[.2,.15,.1,.1,.15,.3,.6,1.1,1.6,2,2.3,2.6,2.8,2.5,2.2,2.2,2.4,2.8,3,2.6,2,1.4,.8,.4],PER=8000;
+let spd=1,T=0,raf=0,D=[],ptr=0,H=[],feed=[],seen={};
+function build(){R=seeded(2026);D=[];const tot=W24.reduce((a,b)=>a+b,0);
+ for(let h=0;h<24;h++){const n=Math.round(PER*W24[h]/tot*.1);for(let i=0;i<n;i++){const a=makeTx('normal');a.h=h;const d=jev(a);D.push({t:h+i/n,a,d})}}
+ R=Math.random;D.sort((x,y)=>x.t-y.t);ptr=0;T=0;H=Array.from({length:24},()=>({approve:0,investigate:0,review:0,block:0}));feed=[];seen={};$('feed').innerHTML='<div class="mut">They appear here as the day goes on.</div>'}
+function note(t,txt){feed.unshift([t,txt]);feed=feed.slice(0,8);$('feed').innerHTML=feed.map(f=>`<div><b class="num">${String(Math.floor(f[0])).padStart(2,'0')}:${String(Math.floor(f[0]%1*60)).padStart(2,'0')}</b>${f[1]}</div>`).join('')}
+let C={n:0,a:0,p:0,b:0,fr:0,frc:0};
+function step(upTo){while(ptr<D.length&&D[ptr].t<=upTo){const e=D[ptr++],o=e.d.o;H[Math.floor(e.t)][o]++;C.n++;if(o==='approve')C.a++;else if(o==='block')C.b++;else C.p++;if(e.a.fraud){C.fr++;if(o!=='approve')C.frc++}
+  if(o==='block'&&!seen.b){seen.b=1;note(e.t,`First payment blocked: ${inr(e.a.amt)} to a ${e.a.np?'new payee':'known payee'}${e.a.h<5?' at night':''}.`)}
+  if(e.a.fraud&&o==='approve'&&!seen.m){seen.m=1;note(e.t,`A fraudulent payment of ${inr(e.a.amt)} looked normal and was approved. This is the kind your team may catch later.`)}
+  if(e.a.fraud&&o!=='approve'&&!seen.f){seen.f=1;note(e.t,`Fraud caught: ${inr(e.a.amt)} was ${o==='block'?'blocked':'held for a person'}.`)}
+  if(e.a.amt>100000&&o!=='approve'&&!seen.big){seen.big=1;note(e.t,`A large payment of ${inr(e.a.amt)} was held for a closer look.`)}}
+ const h=Math.floor(upTo);if(h===9&&!seen.rush){seen.rush=1;note(upTo,'Morning rush starts. Volume climbs through the day.')}
+ if(h===18&&!seen.eve){seen.eve=1;note(upTo,`Evening peak. ${C.p} payments have gone to your team so far.`)}
+ $('k-n').textContent=C.n.toLocaleString('en-IN');$('k-a').textContent=C.n?Math.round(100*C.a/C.n+C.b*100/C.n)+'%':'–';$('k-p').textContent=C.p;$('k-b').textContent=C.b;$('k-f').textContent=C.fr?Math.round(100*C.frc/C.fr)+'%':'–';
+ $('clk').textContent=String(Math.min(24,Math.floor(upTo))).padStart(2,'0')+':'+String(Math.floor(upTo%1*60)).padStart(2,'0')}
+function draw(){const cv=$('cv'),dpr=devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);
+ const L=40,B=24,Tp=8,Rr=8,mx=Math.max(10,...H.map(x=>OUT.reduce((s,o)=>s+x[o],0)))*1.1,bw=(w-L-Rr)/24;c.font='11px system-ui';c.fillStyle='#71717a';c.strokeStyle='#e4e4e7';
+ for(let i=0;i<=3;i++){const y=Tp+(h-B-Tp)*i/3;c.beginPath();c.moveTo(L,y);c.lineTo(w-Rr,y);c.stroke();c.textAlign='right';c.fillText(Math.round(mx*(1-i/3)),L-6,y+4)}
+ c.textAlign='center';for(let k=0;k<24;k+=3)c.fillText(String(k).padStart(2,'0'),L+bw*k+bw/2,h-8);
+ H.forEach((x,k)=>{let y=h-B;for(const o of OUT){const ht=(h-B-Tp)*x[o]/mx;c.fillStyle=SH[o];c.fillRect(L+bw*k+2,y-ht,bw-4,ht);y-=ht}});
+ const cx=L+bw*Math.min(T,24);c.strokeStyle='#18181b';c.setLineDash([3,4]);c.beginPath();c.moveTo(cx,Tp);c.lineTo(cx,h-B);c.stroke();c.setLineDash([])}
+function frame(){draw()}
+function play(){cancelAnimationFrame(raf);if(T>=24||ptr===0&&T===0){build();C={n:0,a:0,p:0,b:0,fr:0,frc:0}}$('go').textContent='⏸ Pause';let last=performance.now();
+ (function f(n){T=Math.min(24,T+(n-last)/1000*spd*(24/60));last=n;step(T);draw();if(T<24&&running)raf=requestAnimationFrame(f);else{running=false;$('go').textContent=T>=24?'↺ Play again':'▶ Resume'}})(last)}
+let running=false;
+$('go').onclick=()=>{if(running){running=false;return}running=true;play()};
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{spd=+b.dataset.s;document.querySelectorAll('[data-s]').forEach(x=>x.classList.toggle('on',x===b))});
+$('skip').onclick=()=>{running=false;if(T>=24){build();C={n:0,a:0,p:0,b:0,fr:0,frc:0}}T=24;step(24);draw();$('go').textContent='↺ Play again'};
+build();draw();addEventListener('resize',draw);
+</script></body></html>

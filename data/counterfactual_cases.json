@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "case": "A",
+      "text": "UPI transfer ₹48,000 to new payee, 02:14",
+      "attrs": {
+        "amount": 48000,
+        "hour": 2,
+        "new_payee": 1,
+        "geo_mismatch": 1
+      },
+      "goal": "what would make it safe?",
+      "expected_story": [
+        "amount→2000",
+        "hour→11",
+        "payee→verified",
+        "geo→usual"
+      ]
+    },
+    {
+      "case": "B",
+      "text": "UPI transfer ₹9,000 to new payee, 19:00",
+      "attrs": {
+        "amount": 9000,
+        "hour": 19,
+        "new_payee": 1,
+        "geo_mismatch": 0
+      },
+      "goal": "what pushes it to Block?",
+      "expected_story": [
+        "hour→3",
+        "geo→mismatch",
+        "amount→48000"
+      ]
+    },
+    {
+      "case": "C",
+      "text": "Utility bill ₹1,320 via net banking, 14:00",
+      "attrs": {
+        "amount": 1320,
+        "hour": 14,
+        "new_payee": 0,
+        "geo_mismatch": 0
+      },
+      "goal": "what would make it risky?",
+      "expected_story": [
+        "amount→60000",
+        "payee→new",
+        "hour→3",
+        "geo→mismatch"
+      ]
+    }
+  ],
+  "amount_grid": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    25000,
+    48000,
+    75000,
+    100000
+  ],
+  "hour_grid": [
+    3,
+    11
+  ],
+  "baseline_default": {
+    "median": 2500,
+    "mad": 1200,
+    "hours": [
+      8,
+      21
+    ]
+  }
+}

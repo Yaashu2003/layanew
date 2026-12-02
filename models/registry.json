@@ -1,0 +1,39 @@
+{
+  "live_version": "v7",
+  "previous_live": "v6",
+  "versions": [
+    {
+      "version": "v7",
+      "date": "2026-11-29",
+      "status": "Live",
+      "training_start": "2026-10-16",
+      "training_end": "2026-11-22",
+      "fraud_found": 73,
+      "live_found": 72,
+      "genuine_held": 4.8,
+      "recommendation": "Go live"
+    },
+    {
+      "version": "v6",
+      "date": "2026-11-28",
+      "status": "Retired",
+      "training_start": "2026-10-15",
+      "training_end": "2026-11-21",
+      "fraud_found": 72,
+      "live_found": 75,
+      "genuine_held": 5.1,
+      "recommendation": "Keep current"
+    },
+    {
+      "version": "v5",
+      "date": "2026-11-27",
+      "status": "Retired",
+      "training_start": "2026-10-14",
+      "training_end": "2026-11-20",
+      "fraud_found": 75,
+      "live_found": 75,
+      "genuine_held": 5.3,
+      "recommendation": "Keep current"
+    }
+  ]
+}

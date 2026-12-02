@@ -1,0 +1,1501 @@
+ticket_id,text,customer_id,label_dept,label_action,label_urgency,ambiguous
+T-00001,"UPI transaction stuck in pending for ₹1,200",C-0475,Technical,Escalate,High,0
+T-00002,Increase my card limit please check urgently,C-0157,Account,Request info,Low,1
+T-00003,How do I give feedback?,C-0429,Other,No action,Low,0
+T-00004,Need statement for last quarter,C-0004,Billing,No action,Low,0
+T-00005,"Fee of ₹8,400 deducted again, please refund",C-0114,Billing,Refund,High,0
+T-00006,What are branch timings on Saturday?,C-0347,Other,No action,Low,0
+T-00007,I was charged twice for a UPI payment,C-0140,Billing,Refund,High,0
+T-00008,Net banking login error 403,C-0252,Technical,Escalate,High,0
+T-00009,Net banking login error 403,C-0091,Technical,Escalate,High,0
+T-00010,App crashes when I open payments also app is slow,C-0325,Technical,Request info,Medium,1
+T-00011,Increase my card limit,C-0254,Account,Request info,Low,0
+T-00012,"Fee of ₹499 deducted again, please refund",C-0439,Billing,Refund,High,0
+T-00013,"UPI transaction stuck in pending for ₹8,400 please check urgently",C-0210,Technical,Escalate,Critical,1
+T-00014,otp not arriving on my phone,C-0322,Technical,Request info,High,0
+T-00015,OTP not arriving on my phone,C-0069,Technical,Request info,High,0
+T-00016,Net banking login error 403,C-0432,Technical,Escalate,High,0
+T-00017,I was charged twice for the annual fee,C-0029,Billing,Refund,High,0
+T-00018,please update my mobile number,C-0386,Account,Request info,Low,0
+T-00019,"Great service, thank you",C-0064,Other,No action,Low,0
+T-00020,OTP not arriving on my phone please check urgently,C-0032,Account,Request info,Critical,1
+T-00021,OTP not arriving on my phone,C-0498,Technical,Request info,High,0
+T-00022,"Fee of ₹8,400 deducted again, please refund",C-0475,Billing,Refund,High,0
+T-00023,need statement for last quarter,C-0071,Billing,No action,Low,0
+T-00024,need statement for last quarter,C-0354,Billing,No action,Low,0
+T-00025,Interest charged wrongly on my loan EMI,C-0048,Billing,Request info,Medium,0
+T-00026,Need statement for last quarter,C-0340,Billing,No action,Low,0
+T-00027,App crashes when I open payments,C-0365,Technical,Request info,Medium,0
+T-00028,Please update my mobile number,C-0445,Account,Request info,Low,0
+T-00029,"Chargeback threat: duplicate debit of ₹2,500 not sure whom to ask",C-0437,Billing,Escalate,Critical,1
+T-00030,I was charged twice for the annual fee,C-0059,Billing,Refund,High,0
+T-00031,How do I give feedback? also app is slow,C-0481,Other,No action,Low,1
+T-00032,Unauthorised login alert on my account,C-0341,Account,Escalate,Critical,0
+T-00033,Increase my card limit,C-0097,Account,Request info,Low,0
+T-00034,UPI transaction stuck in pending for ₹499,C-0354,Technical,Escalate,High,0
+T-00035,UPI transaction stuck in pending for ₹499,C-0065,Technical,Escalate,High,0
+T-00036,Need statement for last quarter,C-0317,Billing,No action,Low,0
+T-00037,"Chargeback threat: duplicate debit of ₹2,500",C-0419,Billing,Escalate,Critical,0
+T-00038,Close my savings account,C-0296,Account,Request info,Medium,0
+T-00039,What are branch timings on Saturday?,C-0159,Other,No action,Low,0
+T-00040,What are branch timings on Saturday? please check urgently,C-0242,Other,No action,Low,1
+T-00041,What are branch timings on Saturday?,C-0365,Other,No action,Low,0
+T-00042,OTP not arriving on my phone,C-0073,Technical,Request info,High,0
+T-00043,What are branch timings on Saturday?,C-0131,Other,No action,Low,0
+T-00044,Please update my mobile number,C-0067,Account,Request info,Low,0
+T-00045,Net banking login error 403,C-0010,Technical,Escalate,High,0
+T-00046,What are branch timings on Saturday?,C-0279,Other,No action,Low,0
+T-00047,"UPI transaction stuck in pending for ₹8,400",C-0019,Technical,Escalate,High,0
+T-00048,Increase my card limit,C-0075,Account,Request info,Low,0
+T-00049,"Fee of ₹2,500 deducted again, please refund",C-0139,Billing,Refund,High,0
+T-00050,"kyc pending, account restricted",C-0327,Account,Escalate,High,0
+T-00051,"UPI transaction stuck in pending for ₹8,400",C-0108,Technical,Escalate,High,0
+T-00052,I was charged twice for my card fee,C-0023,Billing,Refund,High,0
+T-00053,increase my card limit,C-0097,Account,Request info,Low,0
+T-00054,Close my savings account,C-0183,Account,Request info,Medium,0
+T-00055,Please update my mobile number,C-0398,Account,Request info,Low,0
+T-00056,Please update my mobile number,C-0326,Account,Request info,Low,0
+T-00057,Unauthorised login alert on my account,C-0188,Account,Escalate,Critical,0
+T-00058,Unauthorised login alert on my account,C-0428,Account,Escalate,Critical,0
+T-00059,"Chargeback threat: duplicate debit of ₹8,400",C-0463,Billing,Escalate,Critical,0
+T-00060,"KYC pending, account restricted please check urgently",C-0456,Account,Escalate,High,1
+T-00061,"kyc pending, account restricted",C-0143,Account,Escalate,High,0
+T-00062,Close my savings account,C-0346,Account,Request info,Medium,0
+T-00063,How do I give feedback?,C-0284,Other,No action,Low,0
+T-00064,App crashes when I open payments,C-0083,Technical,Request info,Medium,0
+T-00065,Please update my mobile number please check urgently,C-0196,Account,Request info,Medium,1
+T-00066,I was charged twice for a UPI payment,C-0189,Billing,Refund,High,0
+T-00067,What are branch timings on Saturday? please check urgently,C-0099,Other,No action,Medium,1
+T-00068,i was charged twice for a upi payment,C-0342,Billing,Refund,High,0
+T-00069,Close my savings account,C-0200,Account,Request info,Medium,0
+T-00070,What are branch timings on Saturday?,C-0348,Other,No action,Low,0
+T-00071,What are branch timings on Saturday?,C-0052,Other,No action,Low,0
+T-00072,What are branch timings on Saturday?,C-0162,Other,No action,Low,0
+T-00073,"Great service, thank you",C-0184,Other,No action,Low,0
+T-00074,unauthorised login alert on my account,C-0217,Account,Escalate,Critical,0
+T-00075,"Great service, thank you",C-0497,Other,No action,Low,0
+T-00076,Net banking login error 403,C-0146,Technical,Escalate,High,0
+T-00077,"UPI transaction stuck in pending for ₹8,400",C-0177,Technical,Escalate,High,0
+T-00078,What are branch timings on Saturday?,C-0146,Other,No action,Low,0
+T-00079,"Great service, thank you",C-0359,Other,No action,Low,0
+T-00080,UPI transaction stuck in pending for ₹99 also app is slow,C-0245,Technical,Escalate,High,1
+T-00081,Need statement for last quarter,C-0105,Billing,No action,Low,0
+T-00082,Unauthorised login alert on my account,C-0340,Account,Escalate,Critical,0
+T-00083,Close my savings account,C-0262,Account,Request info,Medium,0
+T-00084,Increase my card limit,C-0343,Account,Request info,Low,0
+T-00085,Increase my card limit,C-0105,Account,Request info,Low,0
+T-00086,What are branch timings on Saturday? also app is slow,C-0469,Billing,No action,Low,1
+T-00087,App crashes when I open payments,C-0173,Technical,Request info,Medium,0
+T-00088,"great service, thank you",C-0468,Other,No action,Low,0
+T-00089,Chargeback threat: duplicate debit of ₹499,C-0475,Billing,Escalate,Critical,0
+T-00090,"UPI transaction stuck in pending for ₹1,200",C-0236,Technical,Escalate,High,0
+T-00091,"Great service, thank you",C-0015,Other,No action,Low,0
+T-00092,OTP not arriving on my phone,C-0495,Technical,Request info,High,0
+T-00093,OTP not arriving on my phone,C-0230,Technical,Request info,High,0
+T-00094,Net banking login error 403,C-0368,Technical,Escalate,High,0
+T-00095,UPI transaction stuck in pending for ₹99,C-0014,Technical,Escalate,High,0
+T-00096,Increase my card limit,C-0266,Account,Request info,Low,0
+T-00097,Chargeback threat: duplicate debit of ₹99,C-0180,Billing,Escalate,Critical,0
+T-00098,"Great service, thank you",C-0332,Other,No action,Low,0
+T-00099,Interest charged wrongly on my loan EMI,C-0347,Billing,Request info,Medium,0
+T-00100,What are branch timings on Saturday?,C-0317,Other,No action,Low,0
+T-00101,increase my card limit not sure whom to ask,C-0467,Account,Request info,Low,1
+T-00102,Unauthorised login alert on my account,C-0015,Account,Escalate,Critical,0
+T-00103,please update my mobile number also app is slow,C-0104,Billing,Request info,Low,1
+T-00104,What are branch timings on Saturday?,C-0480,Other,No action,Low,0
+T-00105,What are branch timings on Saturday?,C-0264,Other,No action,Low,0
+T-00106,Need statement for last quarter,C-0268,Billing,No action,Low,0
+T-00107,"Great service, thank you",C-0087,Other,No action,Low,0
+T-00108,Unauthorised login alert on my account not sure whom to ask,C-0073,Account,Escalate,Critical,1
+T-00109,How do I give feedback?,C-0425,Other,No action,Low,0
+T-00110,Close my savings account,C-0465,Account,Request info,Medium,0
+T-00111,App crashes when I open payments not sure whom to ask,C-0407,Technical,Request info,Medium,1
+T-00112,Net banking login error 403,C-0025,Technical,Escalate,High,0
+T-00113,Please update my mobile number,C-0317,Account,Request info,Low,0
+T-00114,What are branch timings on Saturday?,C-0102,Other,No action,Low,0
+T-00115,Increase my card limit,C-0171,Account,Request info,Low,0
+T-00116,what are branch timings on saturday?,C-0362,Other,No action,Low,0
+T-00117,Net banking login error 403,C-0313,Technical,Escalate,High,0
+T-00118,OTP not arriving on my phone,C-0135,Technical,Request info,High,0
+T-00119,otp not arriving on my phone not sure whom to ask,C-0250,Technical,Request info,High,1
+T-00120,App crashes when I open payments please check urgently,C-0393,Technical,Request info,High,1
+T-00121,What are branch timings on Saturday?,C-0353,Other,No action,Low,0
+T-00122,"KYC pending, account restricted",C-0360,Account,Escalate,High,0
+T-00123,Chargeback threat: duplicate debit of ₹99,C-0198,Billing,Escalate,Critical,0
+T-00124,Interest charged wrongly on my loan EMI,C-0330,Billing,Request info,Medium,0
+T-00125,Unauthorised login alert on my account,C-0253,Account,Escalate,Critical,0
+T-00126,Chargeback threat: duplicate debit of ₹99,C-0218,Billing,Escalate,Critical,0
+T-00127,OTP not arriving on my phone,C-0009,Technical,Request info,High,0
+T-00128,"fee of ₹499 deducted again, please refund not sure whom to ask",C-0255,Billing,Refund,Critical,1
+T-00129,Increase my card limit,C-0022,Account,Request info,Low,0
+T-00130,Net banking login error 403,C-0066,Technical,Escalate,High,0
+T-00131,Chargeback threat: duplicate debit of ₹499,C-0141,Billing,Escalate,Critical,0
+T-00132,Net banking login error 403,C-0322,Technical,Escalate,High,0
+T-00133,"chargeback threat: duplicate debit of ₹8,400",C-0034,Billing,Escalate,Critical,0
+T-00134,"KYC pending, account restricted",C-0120,Account,Escalate,High,0
+T-00135,Net banking login error 403,C-0220,Technical,Escalate,High,0
+T-00136,How do I give feedback? not sure whom to ask,C-0123,Billing,No action,Low,1
+T-00137,"Great service, thank you",C-0260,Other,No action,Low,0
+T-00138,Please update my mobile number,C-0145,Account,Request info,Low,0
+T-00139,Close my savings account,C-0325,Account,Request info,Medium,0
+T-00140,How do I give feedback? please check urgently,C-0023,Other,No action,Low,1
+T-00141,Increase my card limit,C-0119,Account,Request info,Low,0
+T-00142,I was charged twice for a UPI payment,C-0015,Billing,Refund,High,0
+T-00143,"Great service, thank you",C-0283,Other,No action,Low,0
+T-00144,Increase my card limit,C-0442,Account,Request info,Low,0
+T-00145,"KYC pending, account restricted",C-0211,Account,Escalate,High,0
+T-00146,Close my savings account,C-0111,Account,Request info,Medium,0
+T-00147,Need statement for last quarter,C-0469,Billing,No action,Low,0
+T-00148,"Chargeback threat: duplicate debit of ₹2,500",C-0478,Billing,Escalate,Critical,0
+T-00149,How do I give feedback?,C-0360,Other,No action,Low,0
+T-00150,Close my savings account,C-0096,Account,Request info,Medium,0
+T-00151,Unauthorised login alert on my account,C-0133,Account,Escalate,Critical,0
+T-00152,Unauthorised login alert on my account,C-0051,Account,Escalate,Critical,0
+T-00153,Need statement for last quarter,C-0414,Billing,No action,Low,0
+T-00154,Increase my card limit,C-0376,Account,Request info,Low,0
+T-00155,What are branch timings on Saturday?,C-0346,Other,No action,Low,0
+T-00156,"Great service, thank you",C-0451,Other,No action,Low,0
+T-00157,UPI transaction stuck in pending for ₹499,C-0017,Technical,Escalate,High,0
+T-00158,Net banking login error 403,C-0247,Technical,Escalate,High,0
+T-00159,"Great service, thank you",C-0399,Other,No action,Low,0
+T-00160,"Fee of ₹499 deducted again, please refund please check urgently",C-0043,Other,Refund,High,1
+T-00161,Increase my card limit,C-0052,Account,Request info,Low,0
+T-00162,Please update my mobile number,C-0247,Account,Request info,Low,0
+T-00163,What are branch timings on Saturday?,C-0249,Other,No action,Low,0
+T-00164,I was charged twice for a UPI payment not sure whom to ask,C-0261,Billing,Refund,Critical,1
+T-00165,How do I give feedback?,C-0094,Other,No action,Low,0
+T-00166,Net banking login error 403,C-0381,Technical,Escalate,High,0
+T-00167,I was charged twice for EMI,C-0382,Billing,Refund,High,0
+T-00168,What are branch timings on Saturday? also app is slow,C-0227,Other,No action,Low,1
+T-00169,Chargeback threat: duplicate debit of ₹499,C-0102,Billing,Escalate,Critical,0
+T-00170,Interest charged wrongly on my loan EMI,C-0262,Billing,Request info,Medium,0
+T-00171,What are branch timings on Saturday?,C-0352,Other,No action,Low,0
+T-00172,Close my savings account,C-0024,Account,Request info,Medium,0
+T-00173,Net banking login error 403,C-0192,Technical,Escalate,High,0
+T-00174,Please update my mobile number,C-0082,Account,Request info,Low,0
+T-00175,Need statement for last quarter,C-0092,Billing,No action,Low,0
+T-00176,"Great service, thank you",C-0385,Other,No action,Low,0
+T-00177,"Great service, thank you",C-0331,Other,No action,Low,0
+T-00178,OTP not arriving on my phone,C-0103,Technical,Request info,High,0
+T-00179,UPI transaction stuck in pending for ₹499,C-0338,Technical,Escalate,High,0
+T-00180,Please update my mobile number,C-0147,Account,Request info,Low,0
+T-00181,"Fee of ₹99 deducted again, please refund also app is slow",C-0056,Billing,Refund,High,1
+T-00182,App crashes when I open payments,C-0419,Technical,Request info,Medium,0
+T-00183,Close my savings account,C-0413,Account,Request info,Medium,0
+T-00184,App crashes when I open payments,C-0015,Technical,Request info,Medium,0
+T-00185,I was charged twice for my card fee,C-0219,Billing,Refund,High,0
+T-00186,"KYC pending, account restricted",C-0079,Account,Escalate,High,0
+T-00187,Close my savings account,C-0313,Account,Request info,Medium,0
+T-00188,App crashes when I open payments,C-0470,Technical,Request info,Medium,0
+T-00189,How do I give feedback? not sure whom to ask,C-0035,Billing,No action,Low,1
+T-00190,Close my savings account,C-0271,Account,Request info,Medium,0
+T-00191,Net banking login error 403,C-0500,Technical,Escalate,High,0
+T-00192,Chargeback threat: duplicate debit of ₹99,C-0207,Billing,Escalate,Critical,0
+T-00193,I was charged twice for my card fee,C-0169,Billing,Refund,High,0
+T-00194,Need statement for last quarter,C-0072,Billing,No action,Low,0
+T-00195,OTP not arriving on my phone please check urgently,C-0245,Technical,Request info,Critical,1
+T-00196,What are branch timings on Saturday?,C-0133,Other,No action,Low,0
+T-00197,How do I give feedback? please check urgently,C-0412,Account,No action,Low,1
+T-00198,"Fee of ₹2,500 deducted again, please refund",C-0481,Billing,Refund,High,0
+T-00199,need statement for last quarter,C-0405,Billing,No action,Low,0
+T-00200,How do I give feedback?,C-0260,Other,No action,Low,0
+T-00201,"UPI transaction stuck in pending for ₹2,500",C-0445,Technical,Escalate,High,0
+T-00202,Increase my card limit,C-0010,Account,Request info,Low,0
+T-00203,Increase my card limit,C-0459,Account,Request info,Low,0
+T-00204,UPI transaction stuck in pending for ₹499,C-0119,Technical,Escalate,High,0
+T-00205,"KYC pending, account restricted",C-0224,Account,Escalate,High,0
+T-00206,App crashes when I open payments,C-0057,Technical,Request info,Medium,0
+T-00207,Interest charged wrongly on my loan EMI also app is slow,C-0099,Billing,Request info,Medium,1
+T-00208,"Fee of ₹1,200 deducted again, please refund",C-0466,Billing,Refund,High,0
+T-00209,Increase my card limit,C-0458,Account,Request info,Low,0
+T-00210,Interest charged wrongly on my loan EMI,C-0110,Billing,Request info,Medium,0
+T-00211,Chargeback threat: duplicate debit of ₹499,C-0081,Billing,Escalate,Critical,0
+T-00212,OTP not arriving on my phone,C-0452,Technical,Request info,High,0
+T-00213,What are branch timings on Saturday?,C-0409,Other,No action,Low,0
+T-00214,Close my savings account,C-0058,Account,Request info,Medium,0
+T-00215,"upi transaction stuck in pending for ₹8,400",C-0436,Technical,Escalate,High,0
+T-00216,Net banking login error 403,C-0354,Technical,Escalate,High,0
+T-00217,What are branch timings on Saturday?,C-0385,Other,No action,Low,0
+T-00218,"KYC pending, account restricted also app is slow",C-0311,Other,Escalate,Critical,1
+T-00219,"Great service, thank you",C-0463,Other,No action,Low,0
+T-00220,How do I give feedback?,C-0160,Other,No action,Low,0
+T-00221,Unauthorised login alert on my account,C-0465,Account,Escalate,Critical,0
+T-00222,Please update my mobile number,C-0449,Account,Request info,Low,0
+T-00223,I was charged twice for my card fee,C-0368,Billing,Refund,High,0
+T-00224,"KYC pending, account restricted also app is slow",C-0295,Account,Escalate,High,1
+T-00225,What are branch timings on Saturday? not sure whom to ask,C-0427,Other,No action,Low,1
+T-00226,UPI transaction stuck in pending for ₹499,C-0204,Technical,Escalate,High,0
+T-00227,I was charged twice for EMI not sure whom to ask,C-0312,Other,Refund,Critical,1
+T-00228,Need statement for last quarter,C-0140,Billing,No action,Low,0
+T-00229,Chargeback threat: duplicate debit of ₹99,C-0402,Billing,Escalate,Critical,0
+T-00230,UPI transaction stuck in pending for ₹99 please check urgently,C-0249,Billing,Escalate,High,1
+T-00231,"kyc pending, account restricted",C-0248,Account,Escalate,High,0
+T-00232,Please update my mobile number,C-0337,Account,Request info,Low,0
+T-00233,App crashes when I open payments,C-0484,Technical,Request info,Medium,0
+T-00234,"Chargeback threat: duplicate debit of ₹1,200",C-0302,Billing,Escalate,Critical,0
+T-00235,otp not arriving on my phone,C-0234,Technical,Request info,High,0
+T-00236,Please update my mobile number,C-0283,Account,Request info,Low,0
+T-00237,How do I give feedback?,C-0278,Other,No action,Low,0
+T-00238,What are branch timings on Saturday?,C-0474,Other,No action,Low,0
+T-00239,increase my card limit,C-0163,Account,Request info,Low,0
+T-00240,Please update my mobile number please check urgently,C-0209,Billing,Request info,Medium,1
+T-00241,App crashes when I open payments,C-0257,Technical,Request info,Medium,0
+T-00242,UPI transaction stuck in pending for ₹99,C-0015,Technical,Escalate,High,0
+T-00243,OTP not arriving on my phone,C-0352,Technical,Request info,High,0
+T-00244,"Fee of ₹2,500 deducted again, please refund",C-0378,Billing,Refund,High,0
+T-00245,App crashes when I open payments,C-0083,Technical,Request info,Medium,0
+T-00246,"UPI transaction stuck in pending for ₹1,200",C-0090,Technical,Escalate,High,0
+T-00247,Net banking login error 403,C-0272,Technical,Escalate,High,0
+T-00248,"Fee of ₹499 deducted again, please refund",C-0432,Billing,Refund,High,0
+T-00249,"kyc pending, account restricted please check urgently",C-0455,Account,Escalate,Critical,1
+T-00250,App crashes when I open payments,C-0478,Technical,Request info,Medium,0
+T-00251,I was charged twice for EMI also app is slow,C-0388,Billing,Refund,High,1
+T-00252,"Great service, thank you not sure whom to ask",C-0171,Other,No action,Medium,1
+T-00253,Need statement for last quarter,C-0035,Billing,No action,Low,0
+T-00254,What are branch timings on Saturday?,C-0064,Other,No action,Low,0
+T-00255,I was charged twice for my card fee,C-0085,Billing,Refund,High,0
+T-00256,Net banking login error 403 not sure whom to ask,C-0031,Account,Escalate,High,1
+T-00257,"upi transaction stuck in pending for ₹2,500",C-0249,Technical,Escalate,High,0
+T-00258,App crashes when I open payments,C-0253,Technical,Request info,Medium,0
+T-00259,Interest charged wrongly on my loan EMI,C-0063,Billing,Request info,Medium,0
+T-00260,Increase my card limit,C-0210,Account,Request info,Low,0
+T-00261,I was charged twice for the annual fee,C-0152,Billing,Refund,High,0
+T-00262,Net banking login error 403,C-0449,Technical,Escalate,High,0
+T-00263,UPI transaction stuck in pending for ₹499,C-0317,Technical,Escalate,High,0
+T-00264,Need statement for last quarter,C-0339,Billing,No action,Low,0
+T-00265,Increase my card limit,C-0296,Account,Request info,Low,0
+T-00266,"Chargeback threat: duplicate debit of ₹8,400",C-0471,Billing,Escalate,Critical,0
+T-00267,"Great service, thank you",C-0283,Other,No action,Low,0
+T-00268,I was charged twice for the annual fee,C-0242,Billing,Refund,High,0
+T-00269,"Chargeback threat: duplicate debit of ₹2,500",C-0222,Billing,Escalate,Critical,0
+T-00270,UPI transaction stuck in pending for ₹99,C-0053,Technical,Escalate,High,0
+T-00271,Need statement for last quarter,C-0472,Billing,No action,Low,0
+T-00272,"KYC pending, account restricted",C-0034,Account,Escalate,High,0
+T-00273,Unauthorised login alert on my account also app is slow,C-0288,Account,Escalate,Critical,1
+T-00274,What are branch timings on Saturday? please check urgently,C-0168,Other,No action,Low,1
+T-00275,"Great service, thank you",C-0122,Other,No action,Low,0
+T-00276,Close my savings account,C-0395,Account,Request info,Medium,0
+T-00277,Net banking login error 403,C-0451,Technical,Escalate,High,0
+T-00278,OTP not arriving on my phone,C-0173,Technical,Request info,High,0
+T-00279,OTP not arriving on my phone,C-0046,Technical,Request info,High,0
+T-00280,net banking login error 403 also app is slow,C-0060,Billing,Escalate,Critical,1
+T-00281,How do I give feedback?,C-0338,Other,No action,Low,0
+T-00282,How do I give feedback?,C-0295,Other,No action,Low,0
+T-00283,"Chargeback threat: duplicate debit of ₹2,500",C-0025,Billing,Escalate,Critical,0
+T-00284,Interest charged wrongly on my loan EMI,C-0014,Billing,Request info,Medium,0
+T-00285,Increase my card limit not sure whom to ask,C-0480,Account,Request info,Low,1
+T-00286,Net banking login error 403,C-0385,Technical,Escalate,High,0
+T-00287,what are branch timings on saturday? please check urgently,C-0298,Other,No action,Medium,1
+T-00288,Please update my mobile number,C-0098,Account,Request info,Low,0
+T-00289,How do I give feedback? not sure whom to ask,C-0390,Technical,No action,Medium,1
+T-00290,net banking login error 403,C-0271,Technical,Escalate,High,0
+T-00291,Close my savings account,C-0231,Account,Request info,Medium,0
+T-00292,Close my savings account,C-0184,Account,Request info,Medium,0
+T-00293,"Fee of ₹2,500 deducted again, please refund",C-0465,Billing,Refund,High,0
+T-00294,I was charged twice for the annual fee,C-0262,Billing,Refund,High,0
+T-00295,"upi transaction stuck in pending for ₹8,400",C-0018,Technical,Escalate,High,0
+T-00296,App crashes when I open payments,C-0025,Technical,Request info,Medium,0
+T-00297,How do I give feedback?,C-0253,Other,No action,Low,0
+T-00298,Increase my card limit,C-0230,Account,Request info,Low,0
+T-00299,Net banking login error 403,C-0126,Technical,Escalate,High,0
+T-00300,"Great service, thank you",C-0299,Other,No action,Low,0
+T-00301,Unauthorised login alert on my account also app is slow,C-0413,Billing,Escalate,Critical,1
+T-00302,How do I give feedback?,C-0235,Other,No action,Low,0
+T-00303,Interest charged wrongly on my loan EMI,C-0369,Billing,Request info,Medium,0
+T-00304,"Chargeback threat: duplicate debit of ₹2,500",C-0270,Billing,Escalate,Critical,0
+T-00305,"UPI transaction stuck in pending for ₹2,500",C-0231,Technical,Escalate,High,0
+T-00306,"Fee of ₹1,200 deducted again, please refund",C-0177,Billing,Refund,High,0
+T-00307,Unauthorised login alert on my account,C-0275,Account,Escalate,Critical,0
+T-00308,"UPI transaction stuck in pending for ₹1,200",C-0139,Technical,Escalate,High,0
+T-00309,Close my savings account please check urgently,C-0436,Account,Request info,Medium,1
+T-00310,I was charged twice for a UPI payment,C-0425,Billing,Refund,High,0
+T-00311,"great service, thank you",C-0100,Other,No action,Low,0
+T-00312,interest charged wrongly on my loan emi,C-0493,Billing,Request info,Medium,0
+T-00313,"upi transaction stuck in pending for ₹1,200",C-0063,Technical,Escalate,High,0
+T-00314,"UPI transaction stuck in pending for ₹8,400",C-0070,Technical,Escalate,High,0
+T-00315,Net banking login error 403,C-0400,Technical,Escalate,High,0
+T-00316,Net banking login error 403,C-0023,Technical,Escalate,High,0
+T-00317,"Fee of ₹99 deducted again, please refund",C-0220,Billing,Refund,High,0
+T-00318,Net banking login error 403 not sure whom to ask,C-0055,Technical,Escalate,High,1
+T-00319,"UPI transaction stuck in pending for ₹1,200",C-0355,Technical,Escalate,High,0
+T-00320,"Chargeback threat: duplicate debit of ₹8,400",C-0453,Billing,Escalate,Critical,0
+T-00321,"great service, thank you",C-0095,Other,No action,Low,0
+T-00322,I was charged twice for a UPI payment,C-0100,Billing,Refund,High,0
+T-00323,"great service, thank you",C-0422,Other,No action,Low,0
+T-00324,"Fee of ₹1,200 deducted again, please refund",C-0039,Billing,Refund,High,0
+T-00325,Close my savings account not sure whom to ask,C-0357,Account,Request info,Medium,1
+T-00326,"Fee of ₹8,400 deducted again, please refund",C-0303,Billing,Refund,High,0
+T-00327,"Fee of ₹8,400 deducted again, please refund",C-0372,Billing,Refund,High,0
+T-00328,otp not arriving on my phone,C-0472,Technical,Request info,High,0
+T-00329,"Fee of ₹1,200 deducted again, please refund",C-0097,Billing,Refund,High,0
+T-00330,"Great service, thank you",C-0073,Other,No action,Low,0
+T-00331,How do I give feedback?,C-0252,Other,No action,Low,0
+T-00332,OTP not arriving on my phone,C-0294,Technical,Request info,High,0
+T-00333,Close my savings account,C-0234,Account,Request info,Medium,0
+T-00334,What are branch timings on Saturday?,C-0279,Other,No action,Low,0
+T-00335,"Chargeback threat: duplicate debit of ₹2,500",C-0300,Billing,Escalate,Critical,0
+T-00336,Close my savings account,C-0299,Account,Request info,Medium,0
+T-00337,What are branch timings on Saturday?,C-0159,Other,No action,Low,0
+T-00338,Net banking login error 403,C-0060,Technical,Escalate,High,0
+T-00339,App crashes when I open payments,C-0197,Technical,Request info,Medium,0
+T-00340,Interest charged wrongly on my loan EMI,C-0073,Billing,Request info,Medium,0
+T-00341,"UPI transaction stuck in pending for ₹2,500",C-0102,Technical,Escalate,High,0
+T-00342,OTP not arriving on my phone,C-0175,Technical,Request info,High,0
+T-00343,Need statement for last quarter,C-0332,Billing,No action,Low,0
+T-00344,Unauthorised login alert on my account,C-0469,Account,Escalate,Critical,0
+T-00345,I was charged twice for my card fee,C-0206,Billing,Refund,High,0
+T-00346,What are branch timings on Saturday? also app is slow,C-0136,Other,No action,Low,1
+T-00347,i was charged twice for emi,C-0351,Billing,Refund,High,0
+T-00348,What are branch timings on Saturday? not sure whom to ask,C-0158,Technical,No action,Medium,1
+T-00349,Increase my card limit,C-0387,Account,Request info,Low,0
+T-00350,"chargeback threat: duplicate debit of ₹1,200",C-0005,Billing,Escalate,Critical,0
+T-00351,"Chargeback threat: duplicate debit of ₹1,200 please check urgently",C-0148,Billing,Escalate,Critical,1
+T-00352,"Fee of ₹2,500 deducted again, please refund please check urgently",C-0306,Other,Refund,High,1
+T-00353,OTP not arriving on my phone,C-0258,Technical,Request info,High,0
+T-00354,I was charged twice for a UPI payment,C-0024,Billing,Refund,High,0
+T-00355,"Chargeback threat: duplicate debit of ₹1,200",C-0275,Billing,Escalate,Critical,0
+T-00356,"KYC pending, account restricted",C-0491,Account,Escalate,High,0
+T-00357,Net banking login error 403,C-0141,Technical,Escalate,High,0
+T-00358,Net banking login error 403,C-0217,Technical,Escalate,High,0
+T-00359,Increase my card limit,C-0383,Account,Request info,Low,0
+T-00360,OTP not arriving on my phone,C-0345,Technical,Request info,High,0
+T-00361,OTP not arriving on my phone,C-0052,Technical,Request info,High,0
+T-00362,How do I give feedback?,C-0465,Other,No action,Low,0
+T-00363,Chargeback threat: duplicate debit of ₹499,C-0411,Billing,Escalate,Critical,0
+T-00364,Interest charged wrongly on my loan EMI,C-0338,Billing,Request info,Medium,0
+T-00365,Net banking login error 403,C-0183,Technical,Escalate,High,0
+T-00366,"Great service, thank you",C-0077,Other,No action,Low,0
+T-00367,Interest charged wrongly on my loan EMI,C-0019,Billing,Request info,Medium,0
+T-00368,Interest charged wrongly on my loan EMI,C-0189,Billing,Request info,Medium,0
+T-00369,Need statement for last quarter,C-0160,Billing,No action,Low,0
+T-00370,Close my savings account,C-0331,Account,Request info,Medium,0
+T-00371,What are branch timings on Saturday?,C-0406,Other,No action,Low,0
+T-00372,OTP not arriving on my phone,C-0191,Technical,Request info,High,0
+T-00373,how do i give feedback?,C-0497,Other,No action,Low,0
+T-00374,App crashes when I open payments,C-0441,Technical,Request info,Medium,0
+T-00375,"Great service, thank you",C-0228,Other,No action,Low,0
+T-00376,Increase my card limit,C-0246,Account,Request info,Low,0
+T-00377,Need statement for last quarter,C-0118,Billing,No action,Low,0
+T-00378,OTP not arriving on my phone,C-0409,Technical,Request info,High,0
+T-00379,Close my savings account,C-0157,Account,Request info,Medium,0
+T-00380,I was charged twice for the annual fee not sure whom to ask,C-0072,Billing,Refund,Critical,1
+T-00381,OTP not arriving on my phone,C-0494,Technical,Request info,High,0
+T-00382,OTP not arriving on my phone,C-0202,Technical,Request info,High,0
+T-00383,"great service, thank you",C-0319,Other,No action,Low,0
+T-00384,"Great service, thank you",C-0384,Other,No action,Low,0
+T-00385,"Great service, thank you",C-0390,Other,No action,Low,0
+T-00386,Unauthorised login alert on my account,C-0480,Account,Escalate,Critical,0
+T-00387,Unauthorised login alert on my account,C-0126,Account,Escalate,Critical,0
+T-00388,"UPI transaction stuck in pending for ₹1,200 please check urgently",C-0098,Other,Escalate,High,1
+T-00389,App crashes when I open payments,C-0434,Technical,Request info,Medium,0
+T-00390,"Great service, thank you",C-0487,Other,No action,Low,0
+T-00391,How do I give feedback?,C-0159,Other,No action,Low,0
+T-00392,I was charged twice for my card fee,C-0425,Billing,Refund,High,0
+T-00393,Increase my card limit,C-0192,Account,Request info,Low,0
+T-00394,how do i give feedback?,C-0008,Other,No action,Low,0
+T-00395,Need statement for last quarter,C-0021,Billing,No action,Low,0
+T-00396,Interest charged wrongly on my loan EMI,C-0468,Billing,Request info,Medium,0
+T-00397,"Fee of ₹1,200 deducted again, please refund",C-0424,Billing,Refund,High,0
+T-00398,Need statement for last quarter not sure whom to ask,C-0083,Account,No action,Low,1
+T-00399,OTP not arriving on my phone,C-0011,Technical,Request info,High,0
+T-00400,What are branch timings on Saturday?,C-0065,Other,No action,Low,0
+T-00401,i was charged twice for the annual fee,C-0213,Billing,Refund,High,0
+T-00402,Interest charged wrongly on my loan EMI,C-0145,Billing,Request info,Medium,0
+T-00403,App crashes when I open payments,C-0427,Technical,Request info,Medium,0
+T-00404,"great service, thank you",C-0489,Other,No action,Low,0
+T-00405,Close my savings account,C-0464,Account,Request info,Medium,0
+T-00406,"KYC pending, account restricted",C-0123,Account,Escalate,High,0
+T-00407,UPI transaction stuck in pending for ₹99,C-0356,Technical,Escalate,High,0
+T-00408,Net banking login error 403,C-0101,Technical,Escalate,High,0
+T-00409,OTP not arriving on my phone please check urgently,C-0264,Account,Request info,Critical,1
+T-00410,how do i give feedback?,C-0038,Other,No action,Low,0
+T-00411,What are branch timings on Saturday?,C-0365,Other,No action,Low,0
+T-00412,What are branch timings on Saturday?,C-0431,Other,No action,Low,0
+T-00413,Increase my card limit,C-0308,Account,Request info,Low,0
+T-00414,Chargeback threat: duplicate debit of ₹99,C-0315,Billing,Escalate,Critical,0
+T-00415,I was charged twice for the annual fee,C-0065,Billing,Refund,High,0
+T-00416,OTP not arriving on my phone,C-0141,Technical,Request info,High,0
+T-00417,OTP not arriving on my phone,C-0214,Technical,Request info,High,0
+T-00418,Please update my mobile number,C-0410,Account,Request info,Low,0
+T-00419,OTP not arriving on my phone,C-0173,Technical,Request info,High,0
+T-00420,"Great service, thank you",C-0324,Other,No action,Low,0
+T-00421,Net banking login error 403,C-0064,Technical,Escalate,High,0
+T-00422,Interest charged wrongly on my loan EMI,C-0263,Billing,Request info,Medium,0
+T-00423,App crashes when I open payments,C-0200,Technical,Request info,Medium,0
+T-00424,How do I give feedback?,C-0443,Other,No action,Low,0
+T-00425,"Great service, thank you please check urgently",C-0218,Other,No action,Low,1
+T-00426,What are branch timings on Saturday?,C-0351,Other,No action,Low,0
+T-00427,How do I give feedback?,C-0194,Other,No action,Low,0
+T-00428,"Great service, thank you",C-0347,Other,No action,Low,0
+T-00429,"Fee of ₹8,400 deducted again, please refund",C-0358,Billing,Refund,High,0
+T-00430,Increase my card limit,C-0171,Account,Request info,Low,0
+T-00431,Close my savings account,C-0232,Account,Request info,Medium,0
+T-00432,App crashes when I open payments,C-0262,Technical,Request info,Medium,0
+T-00433,Net banking login error 403,C-0136,Technical,Escalate,High,0
+T-00434,App crashes when I open payments,C-0449,Technical,Request info,Medium,0
+T-00435,"KYC pending, account restricted",C-0415,Account,Escalate,High,0
+T-00436,What are branch timings on Saturday?,C-0455,Other,No action,Low,0
+T-00437,I was charged twice for my card fee,C-0103,Billing,Refund,High,0
+T-00438,"Chargeback threat: duplicate debit of ₹2,500",C-0067,Billing,Escalate,Critical,0
+T-00439,Need statement for last quarter,C-0032,Billing,No action,Low,0
+T-00440,Close my savings account,C-0083,Account,Request info,Medium,0
+T-00441,what are branch timings on saturday? not sure whom to ask,C-0146,Other,No action,Medium,1
+T-00442,"Chargeback threat: duplicate debit of ₹2,500",C-0362,Billing,Escalate,Critical,0
+T-00443,What are branch timings on Saturday?,C-0365,Other,No action,Low,0
+T-00444,"Great service, thank you",C-0206,Other,No action,Low,0
+T-00445,Close my savings account,C-0402,Account,Request info,Medium,0
+T-00446,Need statement for last quarter please check urgently,C-0385,Billing,No action,Low,1
+T-00447,I was charged twice for the annual fee,C-0209,Billing,Refund,High,0
+T-00448,Net banking login error 403,C-0442,Technical,Escalate,High,0
+T-00449,"Fee of ₹499 deducted again, please refund",C-0485,Billing,Refund,High,0
+T-00450,OTP not arriving on my phone,C-0106,Technical,Request info,High,0
+T-00451,"great service, thank you",C-0256,Other,No action,Low,0
+T-00452,Chargeback threat: duplicate debit of ₹499,C-0424,Billing,Escalate,Critical,0
+T-00453,"Fee of ₹99 deducted again, please refund",C-0223,Billing,Refund,High,0
+T-00454,"Chargeback threat: duplicate debit of ₹8,400",C-0221,Billing,Escalate,Critical,0
+T-00455,I was charged twice for the annual fee,C-0034,Billing,Refund,High,0
+T-00456,Unauthorised login alert on my account,C-0035,Account,Escalate,Critical,0
+T-00457,What are branch timings on Saturday?,C-0313,Other,No action,Low,0
+T-00458,UPI transaction stuck in pending for ₹499,C-0171,Technical,Escalate,High,0
+T-00459,"Great service, thank you",C-0491,Other,No action,Low,0
+T-00460,interest charged wrongly on my loan emi,C-0213,Billing,Request info,Medium,0
+T-00461,Net banking login error 403,C-0500,Technical,Escalate,High,0
+T-00462,"Chargeback threat: duplicate debit of ₹8,400 not sure whom to ask",C-0407,Account,Escalate,Critical,1
+T-00463,App crashes when I open payments,C-0198,Technical,Request info,Medium,0
+T-00464,close my savings account,C-0155,Account,Request info,Medium,0
+T-00465,Increase my card limit,C-0210,Account,Request info,Low,0
+T-00466,Need statement for last quarter,C-0334,Billing,No action,Low,0
+T-00467,"Chargeback threat: duplicate debit of ₹8,400",C-0356,Billing,Escalate,Critical,0
+T-00468,Chargeback threat: duplicate debit of ₹99 also app is slow,C-0357,Technical,Escalate,Critical,1
+T-00469,otp not arriving on my phone also app is slow,C-0312,Account,Request info,High,1
+T-00470,Please update my mobile number,C-0292,Account,Request info,Low,0
+T-00471,How do I give feedback?,C-0004,Other,No action,Low,0
+T-00472,Unauthorised login alert on my account also app is slow,C-0211,Other,Escalate,Critical,1
+T-00473,net banking login error 403 also app is slow,C-0443,Technical,Escalate,Critical,1
+T-00474,"Fee of ₹2,500 deducted again, please refund",C-0141,Billing,Refund,High,0
+T-00475,OTP not arriving on my phone,C-0250,Technical,Request info,High,0
+T-00476,please update my mobile number,C-0141,Account,Request info,Low,0
+T-00477,Need statement for last quarter,C-0282,Billing,No action,Low,0
+T-00478,I was charged twice for a UPI payment,C-0048,Billing,Refund,High,0
+T-00479,What are branch timings on Saturday? not sure whom to ask,C-0500,Other,No action,Low,1
+T-00480,Please update my mobile number,C-0370,Account,Request info,Low,0
+T-00481,UPI transaction stuck in pending for ₹499,C-0155,Technical,Escalate,High,0
+T-00482,Increase my card limit,C-0082,Account,Request info,Low,0
+T-00483,"KYC pending, account restricted",C-0069,Account,Escalate,High,0
+T-00484,OTP not arriving on my phone,C-0116,Technical,Request info,High,0
+T-00485,I was charged twice for the annual fee,C-0355,Billing,Refund,High,0
+T-00486,How do I give feedback?,C-0352,Other,No action,Low,0
+T-00487,app crashes when i open payments,C-0423,Technical,Request info,Medium,0
+T-00488,Net banking login error 403,C-0264,Technical,Escalate,High,0
+T-00489,Close my savings account,C-0289,Account,Request info,Medium,0
+T-00490,"upi transaction stuck in pending for ₹8,400",C-0150,Technical,Escalate,High,0
+T-00491,Need statement for last quarter,C-0227,Billing,No action,Low,0
+T-00492,App crashes when I open payments not sure whom to ask,C-0032,Technical,Request info,Medium,1
+T-00493,How do I give feedback? please check urgently,C-0059,Billing,No action,Low,1
+T-00494,I was charged twice for my card fee,C-0493,Billing,Refund,High,0
+T-00495,App crashes when I open payments,C-0329,Technical,Request info,Medium,0
+T-00496,"Chargeback threat: duplicate debit of ₹2,500 please check urgently",C-0465,Other,Escalate,Critical,1
+T-00497,Please update my mobile number,C-0144,Account,Request info,Low,0
+T-00498,I was charged twice for a UPI payment,C-0211,Billing,Refund,High,0
+T-00499,Chargeback threat: duplicate debit of ₹499,C-0313,Billing,Escalate,Critical,0
+T-00500,Close my savings account,C-0220,Account,Request info,Medium,0
+T-00501,I was charged twice for a UPI payment,C-0143,Billing,Refund,High,0
+T-00502,App crashes when I open payments,C-0124,Technical,Request info,Medium,0
+T-00503,I was charged twice for the annual fee,C-0298,Billing,Refund,High,0
+T-00504,Increase my card limit,C-0421,Account,Request info,Low,0
+T-00505,What are branch timings on Saturday?,C-0048,Other,No action,Low,0
+T-00506,Interest charged wrongly on my loan EMI,C-0119,Billing,Request info,Medium,0
+T-00507,How do I give feedback?,C-0411,Other,No action,Low,0
+T-00508,What are branch timings on Saturday?,C-0085,Other,No action,Low,0
+T-00509,"Fee of ₹1,200 deducted again, please refund",C-0416,Billing,Refund,High,0
+T-00510,Please update my mobile number,C-0466,Account,Request info,Low,0
+T-00511,UPI transaction stuck in pending for ₹499,C-0409,Technical,Escalate,High,0
+T-00512,Chargeback threat: duplicate debit of ₹499,C-0081,Billing,Escalate,Critical,0
+T-00513,Need statement for last quarter please check urgently,C-0373,Technical,No action,Low,1
+T-00514,What are branch timings on Saturday? not sure whom to ask,C-0014,Other,No action,Low,1
+T-00515,I was charged twice for my card fee,C-0130,Billing,Refund,High,0
+T-00516,Unauthorised login alert on my account,C-0471,Account,Escalate,Critical,0
+T-00517,What are branch timings on Saturday?,C-0142,Other,No action,Low,0
+T-00518,How do I give feedback?,C-0457,Other,No action,Low,0
+T-00519,I was charged twice for a UPI payment,C-0400,Billing,Refund,High,0
+T-00520,Increase my card limit,C-0425,Account,Request info,Low,0
+T-00521,"Chargeback threat: duplicate debit of ₹2,500",C-0095,Billing,Escalate,Critical,0
+T-00522,What are branch timings on Saturday?,C-0428,Other,No action,Low,0
+T-00523,close my savings account,C-0456,Account,Request info,Medium,0
+T-00524,"Fee of ₹2,500 deducted again, please refund",C-0228,Billing,Refund,High,0
+T-00525,"kyc pending, account restricted",C-0268,Account,Escalate,High,0
+T-00526,"Fee of ₹1,200 deducted again, please refund not sure whom to ask",C-0291,Other,Refund,Critical,1
+T-00527,"Great service, thank you",C-0171,Other,No action,Low,0
+T-00528,"Great service, thank you",C-0228,Other,No action,Low,0
+T-00529,Net banking login error 403,C-0272,Technical,Escalate,High,0
+T-00530,OTP not arriving on my phone,C-0017,Technical,Request info,High,0
+T-00531,"Fee of ₹499 deducted again, please refund",C-0497,Billing,Refund,High,0
+T-00532,Please update my mobile number please check urgently,C-0340,Account,Request info,Medium,1
+T-00533,I was charged twice for the annual fee also app is slow,C-0134,Billing,Refund,High,1
+T-00534,Interest charged wrongly on my loan EMI please check urgently,C-0303,Billing,Request info,Medium,1
+T-00535,what are branch timings on saturday?,C-0213,Other,No action,Low,0
+T-00536,Net banking login error 403,C-0490,Technical,Escalate,High,0
+T-00537,"Great service, thank you",C-0356,Other,No action,Low,0
+T-00538,What are branch timings on Saturday?,C-0332,Other,No action,Low,0
+T-00539,"upi transaction stuck in pending for ₹8,400",C-0380,Technical,Escalate,High,0
+T-00540,Increase my card limit,C-0155,Account,Request info,Low,0
+T-00541,Increase my card limit,C-0437,Account,Request info,Low,0
+T-00542,What are branch timings on Saturday? not sure whom to ask,C-0093,Other,No action,Low,1
+T-00543,"Great service, thank you",C-0149,Other,No action,Low,0
+T-00544,"KYC pending, account restricted",C-0448,Account,Escalate,High,0
+T-00545,Increase my card limit,C-0450,Account,Request info,Low,0
+T-00546,OTP not arriving on my phone,C-0002,Technical,Request info,High,0
+T-00547,Increase my card limit not sure whom to ask,C-0477,Account,Request info,Low,1
+T-00548,I was charged twice for a UPI payment,C-0053,Billing,Refund,High,0
+T-00549,How do I give feedback?,C-0358,Other,No action,Low,0
+T-00550,"UPI transaction stuck in pending for ₹2,500 please check urgently",C-0239,Billing,Escalate,High,1
+T-00551,UPI transaction stuck in pending for ₹99,C-0410,Technical,Escalate,High,0
+T-00552,What are branch timings on Saturday?,C-0260,Other,No action,Low,0
+T-00553,Interest charged wrongly on my loan EMI,C-0109,Billing,Request info,Medium,0
+T-00554,Chargeback threat: duplicate debit of ₹499,C-0397,Billing,Escalate,Critical,0
+T-00555,"Great service, thank you",C-0403,Other,No action,Low,0
+T-00556,How do I give feedback?,C-0049,Other,No action,Low,0
+T-00557,Please update my mobile number,C-0298,Account,Request info,Low,0
+T-00558,What are branch timings on Saturday?,C-0467,Other,No action,Low,0
+T-00559,"Fee of ₹2,500 deducted again, please refund",C-0044,Billing,Refund,High,0
+T-00560,Please update my mobile number,C-0311,Account,Request info,Low,0
+T-00561,What are branch timings on Saturday? also app is slow,C-0494,Other,No action,Low,1
+T-00562,Net banking login error 403,C-0048,Technical,Escalate,High,0
+T-00563,How do I give feedback?,C-0474,Other,No action,Low,0
+T-00564,"Fee of ₹99 deducted again, please refund please check urgently",C-0449,Billing,Refund,Critical,1
+T-00565,I was charged twice for the annual fee,C-0429,Billing,Refund,High,0
+T-00566,"Great service, thank you",C-0312,Other,No action,Low,0
+T-00567,"UPI transaction stuck in pending for ₹8,400",C-0184,Technical,Escalate,High,0
+T-00568,OTP not arriving on my phone,C-0341,Technical,Request info,High,0
+T-00569,"UPI transaction stuck in pending for ₹8,400",C-0061,Technical,Escalate,High,0
+T-00570,Please update my mobile number,C-0004,Account,Request info,Low,0
+T-00571,"Fee of ₹8,400 deducted again, please refund",C-0338,Billing,Refund,High,0
+T-00572,"KYC pending, account restricted",C-0321,Account,Escalate,High,0
+T-00573,What are branch timings on Saturday?,C-0083,Other,No action,Low,0
+T-00574,how do i give feedback?,C-0135,Other,No action,Low,0
+T-00575,OTP not arriving on my phone,C-0138,Technical,Request info,High,0
+T-00576,Net banking login error 403 please check urgently,C-0206,Other,Escalate,High,1
+T-00577,How do I give feedback? also app is slow,C-0061,Other,No action,Medium,1
+T-00578,"chargeback threat: duplicate debit of ₹2,500",C-0079,Billing,Escalate,Critical,0
+T-00579,What are branch timings on Saturday?,C-0373,Other,No action,Low,0
+T-00580,Increase my card limit also app is slow,C-0030,Billing,Request info,Low,1
+T-00581,Unauthorised login alert on my account,C-0429,Account,Escalate,Critical,0
+T-00582,OTP not arriving on my phone,C-0012,Technical,Request info,High,0
+T-00583,Close my savings account,C-0006,Account,Request info,Medium,0
+T-00584,"UPI transaction stuck in pending for ₹8,400",C-0472,Technical,Escalate,High,0
+T-00585,Net banking login error 403,C-0488,Technical,Escalate,High,0
+T-00586,"Great service, thank you",C-0435,Other,No action,Low,0
+T-00587,"Fee of ₹499 deducted again, please refund",C-0023,Billing,Refund,High,0
+T-00588,Increase my card limit,C-0483,Account,Request info,Low,0
+T-00589,Please update my mobile number,C-0068,Account,Request info,Low,0
+T-00590,Please update my mobile number,C-0162,Account,Request info,Low,0
+T-00591,Please update my mobile number,C-0157,Account,Request info,Low,0
+T-00592,How do I give feedback? please check urgently,C-0160,Other,No action,Medium,1
+T-00593,Please update my mobile number,C-0166,Account,Request info,Low,0
+T-00594,Interest charged wrongly on my loan EMI please check urgently,C-0349,Other,Request info,Medium,1
+T-00595,Increase my card limit,C-0118,Account,Request info,Low,0
+T-00596,Please update my mobile number,C-0378,Account,Request info,Low,0
+T-00597,Interest charged wrongly on my loan EMI,C-0475,Billing,Request info,Medium,0
+T-00598,What are branch timings on Saturday?,C-0496,Other,No action,Low,0
+T-00599,I was charged twice for EMI,C-0238,Billing,Refund,High,0
+T-00600,Increase my card limit,C-0261,Account,Request info,Low,0
+T-00601,"Great service, thank you",C-0475,Other,No action,Low,0
+T-00602,What are branch timings on Saturday?,C-0117,Other,No action,Low,0
+T-00603,Need statement for last quarter,C-0366,Billing,No action,Low,0
+T-00604,Net banking login error 403 not sure whom to ask,C-0474,Technical,Escalate,Critical,1
+T-00605,"Fee of ₹99 deducted again, please refund",C-0418,Billing,Refund,High,0
+T-00606,"KYC pending, account restricted",C-0148,Account,Escalate,High,0
+T-00607,"Fee of ₹2,500 deducted again, please refund",C-0337,Billing,Refund,High,0
+T-00608,"Chargeback threat: duplicate debit of ₹8,400",C-0470,Billing,Escalate,Critical,0
+T-00609,Interest charged wrongly on my loan EMI,C-0156,Billing,Request info,Medium,0
+T-00610,i was charged twice for my card fee,C-0184,Billing,Refund,High,0
+T-00611,"Fee of ₹2,500 deducted again, please refund",C-0447,Billing,Refund,High,0
+T-00612,"kyc pending, account restricted",C-0140,Account,Escalate,High,0
+T-00613,I was charged twice for the annual fee please check urgently,C-0260,Other,Refund,High,1
+T-00614,Interest charged wrongly on my loan EMI,C-0080,Billing,Request info,Medium,0
+T-00615,What are branch timings on Saturday?,C-0491,Other,No action,Low,0
+T-00616,Close my savings account,C-0249,Account,Request info,Medium,0
+T-00617,app crashes when i open payments,C-0135,Technical,Request info,Medium,0
+T-00618,What are branch timings on Saturday?,C-0163,Other,No action,Low,0
+T-00619,Close my savings account,C-0361,Account,Request info,Medium,0
+T-00620,"Great service, thank you",C-0251,Other,No action,Low,0
+T-00621,I was charged twice for a UPI payment please check urgently,C-0099,Billing,Refund,High,1
+T-00622,App crashes when I open payments,C-0366,Technical,Request info,Medium,0
+T-00623,What are branch timings on Saturday?,C-0402,Other,No action,Low,0
+T-00624,what are branch timings on saturday? not sure whom to ask,C-0105,Other,No action,Low,1
+T-00625,App crashes when I open payments,C-0474,Technical,Request info,Medium,0
+T-00626,What are branch timings on Saturday?,C-0229,Other,No action,Low,0
+T-00627,Need statement for last quarter,C-0097,Billing,No action,Low,0
+T-00628,Increase my card limit,C-0361,Account,Request info,Low,0
+T-00629,Need statement for last quarter,C-0425,Billing,No action,Low,0
+T-00630,Interest charged wrongly on my loan EMI,C-0432,Billing,Request info,Medium,0
+T-00631,interest charged wrongly on my loan emi,C-0111,Billing,Request info,Medium,0
+T-00632,"UPI transaction stuck in pending for ₹2,500",C-0050,Technical,Escalate,High,0
+T-00633,"fee of ₹99 deducted again, please refund",C-0240,Billing,Refund,High,0
+T-00634,"Fee of ₹499 deducted again, please refund",C-0211,Billing,Refund,High,0
+T-00635,"Great service, thank you",C-0439,Other,No action,Low,0
+T-00636,how do i give feedback?,C-0261,Other,No action,Low,0
+T-00637,Interest charged wrongly on my loan EMI,C-0289,Billing,Request info,Medium,0
+T-00638,"Great service, thank you",C-0174,Other,No action,Low,0
+T-00639,Please update my mobile number not sure whom to ask,C-0407,Account,Request info,Low,1
+T-00640,What are branch timings on Saturday?,C-0176,Other,No action,Low,0
+T-00641,How do I give feedback?,C-0113,Other,No action,Low,0
+T-00642,Unauthorised login alert on my account,C-0192,Account,Escalate,Critical,0
+T-00643,Chargeback threat: duplicate debit of ₹499,C-0107,Billing,Escalate,Critical,0
+T-00644,UPI transaction stuck in pending for ₹499,C-0469,Technical,Escalate,High,0
+T-00645,Net banking login error 403,C-0215,Technical,Escalate,High,0
+T-00646,Please update my mobile number,C-0432,Account,Request info,Low,0
+T-00647,"kyc pending, account restricted",C-0371,Account,Escalate,High,0
+T-00648,How do I give feedback? please check urgently,C-0286,Other,No action,Medium,1
+T-00649,Net banking login error 403,C-0032,Technical,Escalate,High,0
+T-00650,OTP not arriving on my phone also app is slow,C-0220,Technical,Request info,High,1
+T-00651,App crashes when I open payments,C-0054,Technical,Request info,Medium,0
+T-00652,"KYC pending, account restricted",C-0454,Account,Escalate,High,0
+T-00653,UPI transaction stuck in pending for ₹99 not sure whom to ask,C-0187,Technical,Escalate,Critical,1
+T-00654,I was charged twice for a UPI payment,C-0395,Billing,Refund,High,0
+T-00655,what are branch timings on saturday? not sure whom to ask,C-0445,Other,No action,Low,1
+T-00656,"Great service, thank you",C-0019,Other,No action,Low,0
+T-00657,"Great service, thank you",C-0398,Other,No action,Low,0
+T-00658,Please update my mobile number,C-0033,Account,Request info,Low,0
+T-00659,Need statement for last quarter,C-0041,Billing,No action,Low,0
+T-00660,Close my savings account,C-0140,Account,Request info,Medium,0
+T-00661,Need statement for last quarter,C-0190,Billing,No action,Low,0
+T-00662,OTP not arriving on my phone,C-0323,Technical,Request info,High,0
+T-00663,"Chargeback threat: duplicate debit of ₹1,200 not sure whom to ask",C-0084,Billing,Escalate,Critical,1
+T-00664,How do I give feedback?,C-0166,Other,No action,Low,0
+T-00665,App crashes when I open payments,C-0414,Technical,Request info,Medium,0
+T-00666,Need statement for last quarter,C-0466,Billing,No action,Low,0
+T-00667,"UPI transaction stuck in pending for ₹8,400 also app is slow",C-0356,Technical,Escalate,Critical,1
+T-00668,increase my card limit,C-0163,Account,Request info,Low,0
+T-00669,"KYC pending, account restricted please check urgently",C-0114,Technical,Escalate,Critical,1
+T-00670,Net banking login error 403,C-0114,Technical,Escalate,High,0
+T-00671,Net banking login error 403,C-0300,Technical,Escalate,High,0
+T-00672,"KYC pending, account restricted",C-0243,Account,Escalate,High,0
+T-00673,How do I give feedback?,C-0227,Other,No action,Low,0
+T-00674,"Chargeback threat: duplicate debit of ₹1,200",C-0147,Billing,Escalate,Critical,0
+T-00675,Close my savings account,C-0118,Account,Request info,Medium,0
+T-00676,Close my savings account,C-0376,Account,Request info,Medium,0
+T-00677,"Fee of ₹1,200 deducted again, please refund",C-0141,Billing,Refund,High,0
+T-00678,Unauthorised login alert on my account,C-0418,Account,Escalate,Critical,0
+T-00679,I was charged twice for EMI,C-0420,Billing,Refund,High,0
+T-00680,OTP not arriving on my phone also app is slow,C-0390,Technical,Request info,High,1
+T-00681,"Great service, thank you",C-0295,Other,No action,Low,0
+T-00682,What are branch timings on Saturday? please check urgently,C-0418,Other,No action,Medium,1
+T-00683,"Fee of ₹2,500 deducted again, please refund",C-0257,Billing,Refund,High,0
+T-00684,I was charged twice for a UPI payment,C-0448,Billing,Refund,High,0
+T-00685,What are branch timings on Saturday?,C-0141,Other,No action,Low,0
+T-00686,App crashes when I open payments,C-0489,Technical,Request info,Medium,0
+T-00687,Need statement for last quarter,C-0075,Billing,No action,Low,0
+T-00688,OTP not arriving on my phone,C-0294,Technical,Request info,High,0
+T-00689,Close my savings account,C-0478,Account,Request info,Medium,0
+T-00690,App crashes when I open payments,C-0027,Technical,Request info,Medium,0
+T-00691,what are branch timings on saturday?,C-0095,Other,No action,Low,0
+T-00692,"Chargeback threat: duplicate debit of ₹2,500",C-0096,Billing,Escalate,Critical,0
+T-00693,OTP not arriving on my phone,C-0457,Technical,Request info,High,0
+T-00694,Net banking login error 403 not sure whom to ask,C-0024,Account,Escalate,High,1
+T-00695,OTP not arriving on my phone also app is slow,C-0115,Technical,Request info,High,1
+T-00696,How do I give feedback?,C-0248,Other,No action,Low,0
+T-00697,Net banking login error 403,C-0246,Technical,Escalate,High,0
+T-00698,"Great service, thank you",C-0456,Other,No action,Low,0
+T-00699,"UPI transaction stuck in pending for ₹8,400",C-0285,Technical,Escalate,High,0
+T-00700,"Fee of ₹2,500 deducted again, please refund",C-0295,Billing,Refund,High,0
+T-00701,Increase my card limit not sure whom to ask,C-0491,Technical,Request info,Medium,1
+T-00702,Unauthorised login alert on my account,C-0025,Account,Escalate,Critical,0
+T-00703,What are branch timings on Saturday?,C-0203,Other,No action,Low,0
+T-00704,Close my savings account,C-0251,Account,Request info,Medium,0
+T-00705,How do I give feedback?,C-0063,Other,No action,Low,0
+T-00706,"UPI transaction stuck in pending for ₹8,400",C-0472,Technical,Escalate,High,0
+T-00707,Interest charged wrongly on my loan EMI please check urgently,C-0244,Billing,Request info,Medium,1
+T-00708,"kyc pending, account restricted",C-0094,Account,Escalate,High,0
+T-00709,Close my savings account not sure whom to ask,C-0473,Other,Request info,High,1
+T-00710,"Great service, thank you",C-0029,Other,No action,Low,0
+T-00711,OTP not arriving on my phone,C-0471,Technical,Request info,High,0
+T-00712,UPI transaction stuck in pending for ₹499,C-0065,Technical,Escalate,High,0
+T-00713,Unauthorised login alert on my account,C-0323,Account,Escalate,Critical,0
+T-00714,What are branch timings on Saturday?,C-0281,Other,No action,Low,0
+T-00715,"Chargeback threat: duplicate debit of ₹1,200",C-0353,Billing,Escalate,Critical,0
+T-00716,Increase my card limit,C-0320,Account,Request info,Low,0
+T-00717,Please update my mobile number,C-0142,Account,Request info,Low,0
+T-00718,"UPI transaction stuck in pending for ₹2,500",C-0201,Technical,Escalate,High,0
+T-00719,How do I give feedback?,C-0032,Other,No action,Low,0
+T-00720,How do I give feedback?,C-0132,Other,No action,Low,0
+T-00721,"Chargeback threat: duplicate debit of ₹2,500",C-0263,Billing,Escalate,Critical,0
+T-00722,OTP not arriving on my phone,C-0018,Technical,Request info,High,0
+T-00723,Unauthorised login alert on my account,C-0479,Account,Escalate,Critical,0
+T-00724,Increase my card limit,C-0431,Account,Request info,Low,0
+T-00725,app crashes when i open payments,C-0121,Technical,Request info,Medium,0
+T-00726,What are branch timings on Saturday?,C-0300,Other,No action,Low,0
+T-00727,Please update my mobile number,C-0251,Account,Request info,Low,0
+T-00728,close my savings account,C-0005,Account,Request info,Medium,0
+T-00729,Net banking login error 403,C-0466,Technical,Escalate,High,0
+T-00730,How do I give feedback?,C-0338,Other,No action,Low,0
+T-00731,UPI transaction stuck in pending for ₹499,C-0255,Technical,Escalate,High,0
+T-00732,UPI transaction stuck in pending for ₹99,C-0311,Technical,Escalate,High,0
+T-00733,Increase my card limit,C-0413,Account,Request info,Low,0
+T-00734,How do I give feedback?,C-0098,Other,No action,Low,0
+T-00735,Chargeback threat: duplicate debit of ₹99 please check urgently,C-0207,Account,Escalate,Critical,1
+T-00736,App crashes when I open payments,C-0373,Technical,Request info,Medium,0
+T-00737,Need statement for last quarter,C-0414,Billing,No action,Low,0
+T-00738,please update my mobile number,C-0457,Account,Request info,Low,0
+T-00739,How do I give feedback?,C-0302,Other,No action,Low,0
+T-00740,OTP not arriving on my phone,C-0071,Technical,Request info,High,0
+T-00741,OTP not arriving on my phone,C-0474,Technical,Request info,High,0
+T-00742,What are branch timings on Saturday?,C-0186,Other,No action,Low,0
+T-00743,"Great service, thank you",C-0353,Other,No action,Low,0
+T-00744,please update my mobile number,C-0072,Account,Request info,Low,0
+T-00745,Need statement for last quarter,C-0062,Billing,No action,Low,0
+T-00746,Need statement for last quarter,C-0145,Billing,No action,Low,0
+T-00747,Close my savings account please check urgently,C-0355,Account,Request info,High,1
+T-00748,Close my savings account,C-0158,Account,Request info,Medium,0
+T-00749,"Great service, thank you not sure whom to ask",C-0242,Other,No action,Low,1
+T-00750,OTP not arriving on my phone,C-0365,Technical,Request info,High,0
+T-00751,"Great service, thank you",C-0190,Other,No action,Low,0
+T-00752,net banking login error 403,C-0031,Technical,Escalate,High,0
+T-00753,"Fee of ₹1,200 deducted again, please refund",C-0192,Billing,Refund,High,0
+T-00754,"KYC pending, account restricted",C-0259,Account,Escalate,High,0
+T-00755,What are branch timings on Saturday?,C-0448,Other,No action,Low,0
+T-00756,Need statement for last quarter,C-0444,Billing,No action,Low,0
+T-00757,"Fee of ₹2,500 deducted again, please refund please check urgently",C-0025,Billing,Refund,High,1
+T-00758,"UPI transaction stuck in pending for ₹2,500",C-0305,Technical,Escalate,High,0
+T-00759,"Great service, thank you",C-0100,Other,No action,Low,0
+T-00760,Chargeback threat: duplicate debit of ₹499,C-0121,Billing,Escalate,Critical,0
+T-00761,Close my savings account,C-0226,Account,Request info,Medium,0
+T-00762,Increase my card limit,C-0210,Account,Request info,Low,0
+T-00763,Unauthorised login alert on my account,C-0366,Account,Escalate,Critical,0
+T-00764,Increase my card limit,C-0482,Account,Request info,Low,0
+T-00765,Need statement for last quarter please check urgently,C-0324,Billing,No action,Medium,1
+T-00766,Net banking login error 403,C-0010,Technical,Escalate,High,0
+T-00767,Unauthorised login alert on my account also app is slow,C-0277,Technical,Escalate,Critical,1
+T-00768,I was charged twice for a UPI payment,C-0321,Billing,Refund,High,0
+T-00769,Net banking login error 403,C-0286,Technical,Escalate,High,0
+T-00770,"Great service, thank you",C-0292,Other,No action,Low,0
+T-00771,What are branch timings on Saturday?,C-0262,Other,No action,Low,0
+T-00772,Unauthorised login alert on my account,C-0149,Account,Escalate,Critical,0
+T-00773,App crashes when I open payments,C-0282,Technical,Request info,Medium,0
+T-00774,Increase my card limit,C-0388,Account,Request info,Low,0
+T-00775,How do I give feedback?,C-0243,Other,No action,Low,0
+T-00776,I was charged twice for the annual fee,C-0069,Billing,Refund,High,0
+T-00777,What are branch timings on Saturday?,C-0334,Other,No action,Low,0
+T-00778,App crashes when I open payments,C-0282,Technical,Request info,Medium,0
+T-00779,Interest charged wrongly on my loan EMI,C-0366,Billing,Request info,Medium,0
+T-00780,OTP not arriving on my phone,C-0232,Technical,Request info,High,0
+T-00781,"Fee of ₹8,400 deducted again, please refund",C-0374,Billing,Refund,High,0
+T-00782,I was charged twice for EMI,C-0056,Billing,Refund,High,0
+T-00783,UPI transaction stuck in pending for ₹99,C-0092,Technical,Escalate,High,0
+T-00784,Chargeback threat: duplicate debit of ₹499 also app is slow,C-0241,Other,Escalate,Critical,1
+T-00785,Close my savings account not sure whom to ask,C-0069,Account,Request info,Medium,1
+T-00786,Close my savings account,C-0209,Account,Request info,Medium,0
+T-00787,I was charged twice for my card fee also app is slow,C-0178,Account,Refund,High,1
+T-00788,Need statement for last quarter,C-0322,Billing,No action,Low,0
+T-00789,UPI transaction stuck in pending for ₹499,C-0463,Technical,Escalate,High,0
+T-00790,Unauthorised login alert on my account,C-0091,Account,Escalate,Critical,0
+T-00791,"KYC pending, account restricted",C-0067,Account,Escalate,High,0
+T-00792,otp not arriving on my phone also app is slow,C-0269,Other,Request info,High,1
+T-00793,Interest charged wrongly on my loan EMI,C-0361,Billing,Request info,Medium,0
+T-00794,Close my savings account,C-0256,Account,Request info,Medium,0
+T-00795,"Fee of ₹8,400 deducted again, please refund not sure whom to ask",C-0445,Billing,Refund,High,1
+T-00796,What are branch timings on Saturday?,C-0281,Other,No action,Low,0
+T-00797,What are branch timings on Saturday?,C-0291,Other,No action,Low,0
+T-00798,Please update my mobile number,C-0127,Account,Request info,Low,0
+T-00799,Close my savings account,C-0291,Account,Request info,Medium,0
+T-00800,OTP not arriving on my phone,C-0250,Technical,Request info,High,0
+T-00801,OTP not arriving on my phone,C-0083,Technical,Request info,High,0
+T-00802,Unauthorised login alert on my account,C-0007,Account,Escalate,Critical,0
+T-00803,Unauthorised login alert on my account,C-0141,Account,Escalate,Critical,0
+T-00804,"great service, thank you",C-0213,Other,No action,Low,0
+T-00805,"UPI transaction stuck in pending for ₹1,200 please check urgently",C-0272,Technical,Escalate,High,1
+T-00806,Need statement for last quarter,C-0463,Billing,No action,Low,0
+T-00807,Increase my card limit,C-0251,Account,Request info,Low,0
+T-00808,App crashes when I open payments,C-0431,Technical,Request info,Medium,0
+T-00809,"Fee of ₹2,500 deducted again, please refund",C-0304,Billing,Refund,High,0
+T-00810,Interest charged wrongly on my loan EMI,C-0403,Billing,Request info,Medium,0
+T-00811,increase my card limit,C-0027,Account,Request info,Low,0
+T-00812,UPI transaction stuck in pending for ₹99,C-0444,Technical,Escalate,High,0
+T-00813,net banking login error 403,C-0289,Technical,Escalate,High,0
+T-00814,"Fee of ₹499 deducted again, please refund not sure whom to ask",C-0261,Billing,Refund,High,1
+T-00815,Interest charged wrongly on my loan EMI,C-0008,Billing,Request info,Medium,0
+T-00816,Please update my mobile number,C-0394,Account,Request info,Low,0
+T-00817,Please update my mobile number,C-0327,Account,Request info,Low,0
+T-00818,Close my savings account,C-0339,Account,Request info,Medium,0
+T-00819,I was charged twice for EMI,C-0187,Billing,Refund,High,0
+T-00820,Net banking login error 403,C-0328,Technical,Escalate,High,0
+T-00821,App crashes when I open payments,C-0319,Technical,Request info,Medium,0
+T-00822,Net banking login error 403,C-0302,Technical,Escalate,High,0
+T-00823,Chargeback threat: duplicate debit of ₹499,C-0340,Billing,Escalate,Critical,0
+T-00824,"KYC pending, account restricted please check urgently",C-0226,Account,Escalate,High,1
+T-00825,"Fee of ₹2,500 deducted again, please refund",C-0232,Billing,Refund,High,0
+T-00826,UPI transaction stuck in pending for ₹499,C-0391,Technical,Escalate,High,0
+T-00827,what are branch timings on saturday?,C-0388,Other,No action,Low,0
+T-00828,Net banking login error 403,C-0015,Technical,Escalate,High,0
+T-00829,"KYC pending, account restricted also app is slow",C-0109,Account,Escalate,High,1
+T-00830,App crashes when I open payments,C-0323,Technical,Request info,Medium,0
+T-00831,Increase my card limit also app is slow,C-0300,Other,Request info,Low,1
+T-00832,"KYC pending, account restricted",C-0491,Account,Escalate,High,0
+T-00833,I was charged twice for a UPI payment,C-0480,Billing,Refund,High,0
+T-00834,"Chargeback threat: duplicate debit of ₹1,200 please check urgently",C-0276,Other,Escalate,Critical,1
+T-00835,"Great service, thank you",C-0427,Other,No action,Low,0
+T-00836,Need statement for last quarter,C-0423,Billing,No action,Low,0
+T-00837,Need statement for last quarter,C-0039,Billing,No action,Low,0
+T-00838,"upi transaction stuck in pending for ₹2,500",C-0316,Technical,Escalate,High,0
+T-00839,OTP not arriving on my phone,C-0353,Technical,Request info,High,0
+T-00840,"Great service, thank you",C-0197,Other,No action,Low,0
+T-00841,close my savings account,C-0302,Account,Request info,Medium,0
+T-00842,"Fee of ₹99 deducted again, please refund",C-0267,Billing,Refund,High,0
+T-00843,Net banking login error 403,C-0455,Technical,Escalate,High,0
+T-00844,How do I give feedback? please check urgently,C-0316,Other,No action,Medium,1
+T-00845,OTP not arriving on my phone,C-0073,Technical,Request info,High,0
+T-00846,how do i give feedback? also app is slow,C-0143,Account,No action,Low,1
+T-00847,Please update my mobile number,C-0413,Account,Request info,Low,0
+T-00848,Need statement for last quarter,C-0008,Billing,No action,Low,0
+T-00849,how do i give feedback?,C-0290,Other,No action,Low,0
+T-00850,Interest charged wrongly on my loan EMI,C-0227,Billing,Request info,Medium,0
+T-00851,"Great service, thank you",C-0459,Other,No action,Low,0
+T-00852,Interest charged wrongly on my loan EMI,C-0252,Billing,Request info,Medium,0
+T-00853,App crashes when I open payments not sure whom to ask,C-0286,Account,Request info,High,1
+T-00854,What are branch timings on Saturday?,C-0282,Other,No action,Low,0
+T-00855,What are branch timings on Saturday?,C-0188,Other,No action,Low,0
+T-00856,What are branch timings on Saturday?,C-0249,Other,No action,Low,0
+T-00857,How do I give feedback? not sure whom to ask,C-0243,Account,No action,Low,1
+T-00858,OTP not arriving on my phone,C-0182,Technical,Request info,High,0
+T-00859,"KYC pending, account restricted",C-0177,Account,Escalate,High,0
+T-00860,Please update my mobile number,C-0429,Account,Request info,Low,0
+T-00861,Close my savings account,C-0354,Account,Request info,Medium,0
+T-00862,"Fee of ₹499 deducted again, please refund not sure whom to ask",C-0458,Billing,Refund,High,1
+T-00863,OTP not arriving on my phone,C-0346,Technical,Request info,High,0
+T-00864,What are branch timings on Saturday? also app is slow,C-0056,Account,No action,Low,1
+T-00865,How do I give feedback?,C-0097,Other,No action,Low,0
+T-00866,OTP not arriving on my phone,C-0241,Technical,Request info,High,0
+T-00867,"UPI transaction stuck in pending for ₹1,200 please check urgently",C-0438,Technical,Escalate,High,1
+T-00868,OTP not arriving on my phone,C-0357,Technical,Request info,High,0
+T-00869,"UPI transaction stuck in pending for ₹8,400",C-0490,Technical,Escalate,High,0
+T-00870,OTP not arriving on my phone,C-0224,Technical,Request info,High,0
+T-00871,Interest charged wrongly on my loan EMI,C-0466,Billing,Request info,Medium,0
+T-00872,"Great service, thank you",C-0396,Other,No action,Low,0
+T-00873,"KYC pending, account restricted",C-0057,Account,Escalate,High,0
+T-00874,"Fee of ₹499 deducted again, please refund",C-0288,Billing,Refund,High,0
+T-00875,"Great service, thank you",C-0252,Other,No action,Low,0
+T-00876,How do I give feedback?,C-0348,Other,No action,Low,0
+T-00877,"Fee of ₹2,500 deducted again, please refund",C-0222,Billing,Refund,High,0
+T-00878,Increase my card limit,C-0076,Account,Request info,Low,0
+T-00879,App crashes when I open payments not sure whom to ask,C-0140,Technical,Request info,High,1
+T-00880,"Great service, thank you",C-0459,Other,No action,Low,0
+T-00881,Chargeback threat: duplicate debit of ₹99,C-0308,Billing,Escalate,Critical,0
+T-00882,"Chargeback threat: duplicate debit of ₹8,400",C-0104,Billing,Escalate,Critical,0
+T-00883,UPI transaction stuck in pending for ₹499 not sure whom to ask,C-0206,Technical,Escalate,Critical,1
+T-00884,Chargeback threat: duplicate debit of ₹499,C-0309,Billing,Escalate,Critical,0
+T-00885,App crashes when I open payments,C-0089,Technical,Request info,Medium,0
+T-00886,Interest charged wrongly on my loan EMI,C-0476,Billing,Request info,Medium,0
+T-00887,What are branch timings on Saturday?,C-0145,Other,No action,Low,0
+T-00888,OTP not arriving on my phone,C-0303,Technical,Request info,High,0
+T-00889,Net banking login error 403,C-0081,Technical,Escalate,High,0
+T-00890,What are branch timings on Saturday?,C-0129,Other,No action,Low,0
+T-00891,I was charged twice for the annual fee,C-0467,Billing,Refund,High,0
+T-00892,What are branch timings on Saturday?,C-0449,Other,No action,Low,0
+T-00893,"UPI transaction stuck in pending for ₹2,500",C-0379,Technical,Escalate,High,0
+T-00894,Chargeback threat: duplicate debit of ₹499,C-0466,Billing,Escalate,Critical,0
+T-00895,what are branch timings on saturday? please check urgently,C-0166,Other,No action,Low,1
+T-00896,"upi transaction stuck in pending for ₹1,200 not sure whom to ask",C-0349,Technical,Escalate,Critical,1
+T-00897,App crashes when I open payments,C-0250,Technical,Request info,Medium,0
+T-00898,"Great service, thank you",C-0154,Other,No action,Low,0
+T-00899,Net banking login error 403,C-0380,Technical,Escalate,High,0
+T-00900,How do I give feedback?,C-0198,Other,No action,Low,0
+T-00901,How do I give feedback?,C-0062,Other,No action,Low,0
+T-00902,App crashes when I open payments,C-0397,Technical,Request info,Medium,0
+T-00903,"Great service, thank you",C-0413,Other,No action,Low,0
+T-00904,"chargeback threat: duplicate debit of ₹8,400",C-0483,Billing,Escalate,Critical,0
+T-00905,I was charged twice for the annual fee,C-0411,Billing,Refund,High,0
+T-00906,OTP not arriving on my phone,C-0133,Technical,Request info,High,0
+T-00907,Need statement for last quarter,C-0462,Billing,No action,Low,0
+T-00908,otp not arriving on my phone,C-0321,Technical,Request info,High,0
+T-00909,How do I give feedback?,C-0434,Other,No action,Low,0
+T-00910,Need statement for last quarter,C-0099,Billing,No action,Low,0
+T-00911,how do i give feedback?,C-0009,Other,No action,Low,0
+T-00912,I was charged twice for my card fee,C-0118,Billing,Refund,High,0
+T-00913,How do I give feedback?,C-0394,Other,No action,Low,0
+T-00914,Increase my card limit also app is slow,C-0394,Other,Request info,Medium,1
+T-00915,Please update my mobile number not sure whom to ask,C-0136,Technical,Request info,Medium,1
+T-00916,"Great service, thank you",C-0052,Other,No action,Low,0
+T-00917,"Great service, thank you",C-0234,Other,No action,Low,0
+T-00918,OTP not arriving on my phone,C-0424,Technical,Request info,High,0
+T-00919,increase my card limit,C-0241,Account,Request info,Low,0
+T-00920,"Great service, thank you",C-0136,Other,No action,Low,0
+T-00921,Need statement for last quarter,C-0190,Billing,No action,Low,0
+T-00922,How do I give feedback?,C-0030,Other,No action,Low,0
+T-00923,Net banking login error 403 not sure whom to ask,C-0426,Technical,Escalate,High,1
+T-00924,Increase my card limit also app is slow,C-0023,Account,Request info,Low,1
+T-00925,"Fee of ₹8,400 deducted again, please refund",C-0099,Billing,Refund,High,0
+T-00926,Please update my mobile number,C-0019,Account,Request info,Low,0
+T-00927,I was charged twice for EMI also app is slow,C-0346,Billing,Refund,High,1
+T-00928,How do I give feedback?,C-0458,Other,No action,Low,0
+T-00929,Interest charged wrongly on my loan EMI,C-0338,Billing,Request info,Medium,0
+T-00930,Please update my mobile number please check urgently,C-0135,Account,Request info,Low,1
+T-00931,How do I give feedback?,C-0087,Other,No action,Low,0
+T-00932,Interest charged wrongly on my loan EMI,C-0455,Billing,Request info,Medium,0
+T-00933,"KYC pending, account restricted",C-0359,Account,Escalate,High,0
+T-00934,Please update my mobile number please check urgently,C-0238,Technical,Request info,Low,1
+T-00935,Increase my card limit,C-0454,Account,Request info,Low,0
+T-00936,How do I give feedback?,C-0314,Other,No action,Low,0
+T-00937,Increase my card limit,C-0379,Account,Request info,Low,0
+T-00938,"Great service, thank you also app is slow",C-0270,Account,No action,Low,1
+T-00939,How do I give feedback? also app is slow,C-0259,Other,No action,Medium,1
+T-00940,"UPI transaction stuck in pending for ₹1,200",C-0416,Technical,Escalate,High,0
+T-00941,Need statement for last quarter,C-0166,Billing,No action,Low,0
+T-00942,How do I give feedback?,C-0069,Other,No action,Low,0
+T-00943,What are branch timings on Saturday?,C-0276,Other,No action,Low,0
+T-00944,"UPI transaction stuck in pending for ₹2,500",C-0019,Technical,Escalate,High,0
+T-00945,what are branch timings on saturday?,C-0344,Other,No action,Low,0
+T-00946,How do I give feedback?,C-0049,Other,No action,Low,0
+T-00947,Interest charged wrongly on my loan EMI,C-0332,Billing,Request info,Medium,0
+T-00948,OTP not arriving on my phone,C-0355,Technical,Request info,High,0
+T-00949,"UPI transaction stuck in pending for ₹1,200",C-0042,Technical,Escalate,High,0
+T-00950,what are branch timings on saturday? not sure whom to ask,C-0447,Other,No action,Low,1
+T-00951,App crashes when I open payments,C-0343,Technical,Request info,Medium,0
+T-00952,Interest charged wrongly on my loan EMI,C-0339,Billing,Request info,Medium,0
+T-00953,what are branch timings on saturday?,C-0365,Other,No action,Low,0
+T-00954,Unauthorised login alert on my account,C-0095,Account,Escalate,Critical,0
+T-00955,OTP not arriving on my phone not sure whom to ask,C-0447,Technical,Request info,High,1
+T-00956,What are branch timings on Saturday?,C-0068,Other,No action,Low,0
+T-00957,"Great service, thank you",C-0044,Other,No action,Low,0
+T-00958,OTP not arriving on my phone not sure whom to ask,C-0011,Other,Request info,High,1
+T-00959,App crashes when I open payments,C-0443,Technical,Request info,Medium,0
+T-00960,UPI transaction stuck in pending for ₹99,C-0281,Technical,Escalate,High,0
+T-00961,Interest charged wrongly on my loan EMI,C-0342,Billing,Request info,Medium,0
+T-00962,"Great service, thank you",C-0349,Other,No action,Low,0
+T-00963,unauthorised login alert on my account,C-0406,Account,Escalate,Critical,0
+T-00964,"Great service, thank you please check urgently",C-0297,Billing,No action,Medium,1
+T-00965,App crashes when I open payments,C-0469,Technical,Request info,Medium,0
+T-00966,App crashes when I open payments,C-0296,Technical,Request info,Medium,0
+T-00967,Unauthorised login alert on my account,C-0217,Account,Escalate,Critical,0
+T-00968,please update my mobile number please check urgently,C-0326,Technical,Request info,Low,1
+T-00969,Unauthorised login alert on my account,C-0392,Account,Escalate,Critical,0
+T-00970,"Chargeback threat: duplicate debit of ₹2,500",C-0146,Billing,Escalate,Critical,0
+T-00971,how do i give feedback?,C-0178,Other,No action,Low,0
+T-00972,What are branch timings on Saturday?,C-0160,Other,No action,Low,0
+T-00973,What are branch timings on Saturday?,C-0020,Other,No action,Low,0
+T-00974,How do I give feedback?,C-0449,Other,No action,Low,0
+T-00975,"KYC pending, account restricted",C-0249,Account,Escalate,High,0
+T-00976,Chargeback threat: duplicate debit of ₹499,C-0276,Billing,Escalate,Critical,0
+T-00977,Interest charged wrongly on my loan EMI please check urgently,C-0438,Billing,Request info,Medium,1
+T-00978,How do I give feedback?,C-0069,Other,No action,Low,0
+T-00979,Need statement for last quarter,C-0115,Billing,No action,Low,0
+T-00980,"KYC pending, account restricted",C-0452,Account,Escalate,High,0
+T-00981,App crashes when I open payments,C-0410,Technical,Request info,Medium,0
+T-00982,UPI transaction stuck in pending for ₹99,C-0321,Technical,Escalate,High,0
+T-00983,how do i give feedback? not sure whom to ask,C-0319,Other,No action,Low,1
+T-00984,Interest charged wrongly on my loan EMI,C-0215,Billing,Request info,Medium,0
+T-00985,UPI transaction stuck in pending for ₹99,C-0067,Technical,Escalate,High,0
+T-00986,Need statement for last quarter,C-0430,Billing,No action,Low,0
+T-00987,Close my savings account,C-0121,Account,Request info,Medium,0
+T-00988,"Great service, thank you",C-0077,Other,No action,Low,0
+T-00989,Unauthorised login alert on my account,C-0162,Account,Escalate,Critical,0
+T-00990,"Great service, thank you please check urgently",C-0192,Other,No action,Low,1
+T-00991,Chargeback threat: duplicate debit of ₹99,C-0284,Billing,Escalate,Critical,0
+T-00992,Unauthorised login alert on my account,C-0156,Account,Escalate,Critical,0
+T-00993,Chargeback threat: duplicate debit of ₹499,C-0183,Billing,Escalate,Critical,0
+T-00994,OTP not arriving on my phone,C-0441,Technical,Request info,High,0
+T-00995,App crashes when I open payments,C-0020,Technical,Request info,Medium,0
+T-00996,Net banking login error 403 not sure whom to ask,C-0354,Technical,Escalate,High,1
+T-00997,Need statement for last quarter,C-0278,Billing,No action,Low,0
+T-00998,How do I give feedback?,C-0337,Other,No action,Low,0
+T-00999,Interest charged wrongly on my loan EMI,C-0169,Billing,Request info,Medium,0
+T-01000,Chargeback threat: duplicate debit of ₹99 not sure whom to ask,C-0236,Billing,Escalate,Critical,1
+T-01001,Chargeback threat: duplicate debit of ₹499,C-0261,Billing,Escalate,Critical,0
+T-01002,"Great service, thank you",C-0439,Other,No action,Low,0
+T-01003,net banking login error 403,C-0291,Technical,Escalate,High,0
+T-01004,Close my savings account,C-0035,Account,Request info,Medium,0
+T-01005,Chargeback threat: duplicate debit of ₹99,C-0359,Billing,Escalate,Critical,0
+T-01006,Please update my mobile number,C-0172,Account,Request info,Low,0
+T-01007,Interest charged wrongly on my loan EMI,C-0049,Billing,Request info,Medium,0
+T-01008,"Chargeback threat: duplicate debit of ₹2,500",C-0469,Billing,Escalate,Critical,0
+T-01009,Increase my card limit,C-0066,Account,Request info,Low,0
+T-01010,What are branch timings on Saturday?,C-0037,Other,No action,Low,0
+T-01011,"Great service, thank you",C-0027,Other,No action,Low,0
+T-01012,Unauthorised login alert on my account,C-0069,Account,Escalate,Critical,0
+T-01013,UPI transaction stuck in pending for ₹499,C-0318,Technical,Escalate,High,0
+T-01014,I was charged twice for a UPI payment,C-0447,Billing,Refund,High,0
+T-01015,What are branch timings on Saturday?,C-0308,Other,No action,Low,0
+T-01016,Increase my card limit,C-0499,Account,Request info,Low,0
+T-01017,OTP not arriving on my phone,C-0115,Technical,Request info,High,0
+T-01018,Close my savings account,C-0273,Account,Request info,Medium,0
+T-01019,Interest charged wrongly on my loan EMI,C-0382,Billing,Request info,Medium,0
+T-01020,"Great service, thank you",C-0094,Other,No action,Low,0
+T-01021,Increase my card limit,C-0340,Account,Request info,Low,0
+T-01022,"Great service, thank you please check urgently",C-0336,Other,No action,Low,1
+T-01023,App crashes when I open payments,C-0316,Technical,Request info,Medium,0
+T-01024,Unauthorised login alert on my account,C-0404,Account,Escalate,Critical,0
+T-01025,What are branch timings on Saturday?,C-0307,Other,No action,Low,0
+T-01026,"Great service, thank you",C-0440,Other,No action,Low,0
+T-01027,OTP not arriving on my phone,C-0316,Technical,Request info,High,0
+T-01028,What are branch timings on Saturday?,C-0187,Other,No action,Low,0
+T-01029,"Great service, thank you",C-0319,Other,No action,Low,0
+T-01030,Unauthorised login alert on my account,C-0458,Account,Escalate,Critical,0
+T-01031,"Great service, thank you",C-0425,Other,No action,Low,0
+T-01032,"UPI transaction stuck in pending for ₹1,200",C-0494,Technical,Escalate,High,0
+T-01033,"KYC pending, account restricted",C-0237,Account,Escalate,High,0
+T-01034,how do i give feedback?,C-0403,Other,No action,Low,0
+T-01035,What are branch timings on Saturday?,C-0452,Other,No action,Low,0
+T-01036,OTP not arriving on my phone,C-0240,Technical,Request info,High,0
+T-01037,Unauthorised login alert on my account,C-0177,Account,Escalate,Critical,0
+T-01038,otp not arriving on my phone,C-0161,Technical,Request info,High,0
+T-01039,Increase my card limit,C-0432,Account,Request info,Low,0
+T-01040,What are branch timings on Saturday?,C-0067,Other,No action,Low,0
+T-01041,Need statement for last quarter,C-0133,Billing,No action,Low,0
+T-01042,Interest charged wrongly on my loan EMI please check urgently,C-0383,Technical,Request info,Medium,1
+T-01043,UPI transaction stuck in pending for ₹499 please check urgently,C-0465,Technical,Escalate,Critical,1
+T-01044,Please update my mobile number,C-0478,Account,Request info,Low,0
+T-01045,"Chargeback threat: duplicate debit of ₹8,400",C-0084,Billing,Escalate,Critical,0
+T-01046,"Fee of ₹2,500 deducted again, please refund",C-0387,Billing,Refund,High,0
+T-01047,"Great service, thank you",C-0393,Other,No action,Low,0
+T-01048,"KYC pending, account restricted",C-0179,Account,Escalate,High,0
+T-01049,need statement for last quarter,C-0170,Billing,No action,Low,0
+T-01050,Interest charged wrongly on my loan EMI also app is slow,C-0282,Account,Request info,Medium,1
+T-01051,"Great service, thank you please check urgently",C-0093,Other,No action,Low,1
+T-01052,close my savings account please check urgently,C-0045,Account,Request info,Medium,1
+T-01053,Interest charged wrongly on my loan EMI,C-0062,Billing,Request info,Medium,0
+T-01054,Please update my mobile number,C-0235,Account,Request info,Low,0
+T-01055,Unauthorised login alert on my account,C-0119,Account,Escalate,Critical,0
+T-01056,Unauthorised login alert on my account,C-0345,Account,Escalate,Critical,0
+T-01057,"Great service, thank you",C-0457,Other,No action,Low,0
+T-01058,OTP not arriving on my phone,C-0256,Technical,Request info,High,0
+T-01059,How do I give feedback?,C-0440,Other,No action,Low,0
+T-01060,OTP not arriving on my phone,C-0344,Technical,Request info,High,0
+T-01061,OTP not arriving on my phone also app is slow,C-0298,Technical,Request info,High,1
+T-01062,"Great service, thank you also app is slow",C-0259,Other,No action,Low,1
+T-01063,"Chargeback threat: duplicate debit of ₹2,500",C-0277,Billing,Escalate,Critical,0
+T-01064,I was charged twice for a UPI payment,C-0126,Billing,Refund,High,0
+T-01065,App crashes when I open payments,C-0067,Technical,Request info,Medium,0
+T-01066,Need statement for last quarter,C-0275,Billing,No action,Low,0
+T-01067,How do I give feedback? please check urgently,C-0418,Account,No action,Low,1
+T-01068,"UPI transaction stuck in pending for ₹1,200 also app is slow",C-0029,Technical,Escalate,High,1
+T-01069,"Fee of ₹499 deducted again, please refund",C-0086,Billing,Refund,High,0
+T-01070,Interest charged wrongly on my loan EMI also app is slow,C-0282,Billing,Request info,Medium,1
+T-01071,"kyc pending, account restricted",C-0318,Account,Escalate,High,0
+T-01072,"Chargeback threat: duplicate debit of ₹1,200 not sure whom to ask",C-0283,Account,Escalate,Critical,1
+T-01073,Close my savings account,C-0178,Account,Request info,Medium,0
+T-01074,Please update my mobile number,C-0217,Account,Request info,Low,0
+T-01075,Need statement for last quarter,C-0399,Billing,No action,Low,0
+T-01076,"KYC pending, account restricted",C-0434,Account,Escalate,High,0
+T-01077,What are branch timings on Saturday?,C-0383,Other,No action,Low,0
+T-01078,"great service, thank you",C-0226,Other,No action,Low,0
+T-01079,OTP not arriving on my phone,C-0202,Technical,Request info,High,0
+T-01080,"great service, thank you",C-0266,Other,No action,Low,0
+T-01081,Increase my card limit,C-0188,Account,Request info,Low,0
+T-01082,Net banking login error 403 not sure whom to ask,C-0467,Technical,Escalate,High,1
+T-01083,Increase my card limit,C-0393,Account,Request info,Low,0
+T-01084,Increase my card limit,C-0064,Account,Request info,Low,0
+T-01085,"Fee of ₹8,400 deducted again, please refund",C-0324,Billing,Refund,High,0
+T-01086,UPI transaction stuck in pending for ₹99,C-0163,Technical,Escalate,High,0
+T-01087,UPI transaction stuck in pending for ₹99,C-0014,Technical,Escalate,High,0
+T-01088,"Great service, thank you",C-0173,Other,No action,Low,0
+T-01089,OTP not arriving on my phone,C-0253,Technical,Request info,High,0
+T-01090,"Great service, thank you",C-0006,Other,No action,Low,0
+T-01091,Chargeback threat: duplicate debit of ₹499,C-0065,Billing,Escalate,Critical,0
+T-01092,what are branch timings on saturday? please check urgently,C-0460,Account,No action,Low,1
+T-01093,"Great service, thank you",C-0425,Other,No action,Low,0
+T-01094,Interest charged wrongly on my loan EMI,C-0195,Billing,Request info,Medium,0
+T-01095,OTP not arriving on my phone,C-0251,Technical,Request info,High,0
+T-01096,Interest charged wrongly on my loan EMI also app is slow,C-0452,Other,Request info,Medium,1
+T-01097,interest charged wrongly on my loan emi,C-0453,Billing,Request info,Medium,0
+T-01098,"Fee of ₹8,400 deducted again, please refund",C-0075,Billing,Refund,High,0
+T-01099,App crashes when I open payments,C-0402,Technical,Request info,Medium,0
+T-01100,"Fee of ₹1,200 deducted again, please refund",C-0481,Billing,Refund,High,0
+T-01101,"Great service, thank you",C-0320,Other,No action,Low,0
+T-01102,"Great service, thank you",C-0013,Other,No action,Low,0
+T-01103,OTP not arriving on my phone,C-0153,Technical,Request info,High,0
+T-01104,OTP not arriving on my phone,C-0176,Technical,Request info,High,0
+T-01105,App crashes when I open payments,C-0448,Technical,Request info,Medium,0
+T-01106,I was charged twice for a UPI payment,C-0471,Billing,Refund,High,0
+T-01107,Need statement for last quarter,C-0288,Billing,No action,Low,0
+T-01108,UPI transaction stuck in pending for ₹99,C-0152,Technical,Escalate,High,0
+T-01109,"Fee of ₹2,500 deducted again, please refund",C-0138,Billing,Refund,High,0
+T-01110,Close my savings account,C-0372,Account,Request info,Medium,0
+T-01111,Net banking login error 403,C-0170,Technical,Escalate,High,0
+T-01112,Unauthorised login alert on my account,C-0463,Account,Escalate,Critical,0
+T-01113,How do I give feedback?,C-0027,Other,No action,Low,0
+T-01114,Interest charged wrongly on my loan EMI,C-0314,Billing,Request info,Medium,0
+T-01115,Increase my card limit,C-0476,Account,Request info,Low,0
+T-01116,interest charged wrongly on my loan emi also app is slow,C-0466,Billing,Request info,High,1
+T-01117,Please update my mobile number,C-0349,Account,Request info,Low,0
+T-01118,"Great service, thank you",C-0283,Other,No action,Low,0
+T-01119,"Chargeback threat: duplicate debit of ₹8,400",C-0364,Billing,Escalate,Critical,0
+T-01120,Close my savings account,C-0331,Account,Request info,Medium,0
+T-01121,What are branch timings on Saturday?,C-0389,Other,No action,Low,0
+T-01122,"upi transaction stuck in pending for ₹8,400",C-0455,Technical,Escalate,High,0
+T-01123,OTP not arriving on my phone,C-0093,Technical,Request info,High,0
+T-01124,Unauthorised login alert on my account,C-0165,Account,Escalate,Critical,0
+T-01125,"Chargeback threat: duplicate debit of ₹2,500 not sure whom to ask",C-0182,Other,Escalate,Critical,1
+T-01126,I was charged twice for my card fee,C-0283,Billing,Refund,High,0
+T-01127,Interest charged wrongly on my loan EMI,C-0183,Billing,Request info,Medium,0
+T-01128,How do I give feedback?,C-0054,Other,No action,Low,0
+T-01129,UPI transaction stuck in pending for ₹99,C-0369,Technical,Escalate,High,0
+T-01130,App crashes when I open payments,C-0309,Technical,Request info,Medium,0
+T-01131,"UPI transaction stuck in pending for ₹8,400",C-0217,Technical,Escalate,High,0
+T-01132,I was charged twice for a UPI payment,C-0425,Billing,Refund,High,0
+T-01133,interest charged wrongly on my loan emi,C-0339,Billing,Request info,Medium,0
+T-01134,"chargeback threat: duplicate debit of ₹1,200",C-0139,Billing,Escalate,Critical,0
+T-01135,What are branch timings on Saturday?,C-0341,Other,No action,Low,0
+T-01136,I was charged twice for EMI,C-0042,Billing,Refund,High,0
+T-01137,What are branch timings on Saturday? please check urgently,C-0008,Account,No action,Low,1
+T-01138,interest charged wrongly on my loan emi,C-0167,Billing,Request info,Medium,0
+T-01139,Net banking login error 403 also app is slow,C-0104,Technical,Escalate,High,1
+T-01140,Unauthorised login alert on my account,C-0473,Account,Escalate,Critical,0
+T-01141,Net banking login error 403 please check urgently,C-0127,Technical,Escalate,High,1
+T-01142,UPI transaction stuck in pending for ₹99 also app is slow,C-0008,Technical,Escalate,High,1
+T-01143,How do I give feedback?,C-0118,Other,No action,Low,0
+T-01144,Interest charged wrongly on my loan EMI not sure whom to ask,C-0414,Billing,Request info,Medium,1
+T-01145,"Great service, thank you",C-0475,Other,No action,Low,0
+T-01146,Net banking login error 403,C-0263,Technical,Escalate,High,0
+T-01147,"KYC pending, account restricted",C-0260,Account,Escalate,High,0
+T-01148,"Fee of ₹499 deducted again, please refund",C-0109,Billing,Refund,High,0
+T-01149,How do I give feedback?,C-0113,Other,No action,Low,0
+T-01150,Net banking login error 403,C-0373,Technical,Escalate,High,0
+T-01151,How do I give feedback?,C-0489,Other,No action,Low,0
+T-01152,UPI transaction stuck in pending for ₹499,C-0126,Technical,Escalate,High,0
+T-01153,"KYC pending, account restricted",C-0096,Account,Escalate,High,0
+T-01154,"UPI transaction stuck in pending for ₹8,400",C-0326,Technical,Escalate,High,0
+T-01155,What are branch timings on Saturday?,C-0009,Other,No action,Low,0
+T-01156,"Great service, thank you not sure whom to ask",C-0435,Other,No action,Low,1
+T-01157,Interest charged wrongly on my loan EMI,C-0430,Billing,Request info,Medium,0
+T-01158,Increase my card limit,C-0269,Account,Request info,Low,0
+T-01159,chargeback threat: duplicate debit of ₹99,C-0083,Billing,Escalate,Critical,0
+T-01160,Net banking login error 403,C-0279,Technical,Escalate,High,0
+T-01161,"KYC pending, account restricted not sure whom to ask",C-0453,Billing,Escalate,Critical,1
+T-01162,Need statement for last quarter,C-0386,Billing,No action,Low,0
+T-01163,OTP not arriving on my phone,C-0094,Technical,Request info,High,0
+T-01164,"fee of ₹99 deducted again, please refund",C-0430,Billing,Refund,High,0
+T-01165,net banking login error 403,C-0222,Technical,Escalate,High,0
+T-01166,Chargeback threat: duplicate debit of ₹499,C-0137,Billing,Escalate,Critical,0
+T-01167,"UPI transaction stuck in pending for ₹1,200",C-0004,Technical,Escalate,High,0
+T-01168,"KYC pending, account restricted also app is slow",C-0196,Other,Escalate,High,1
+T-01169,Net banking login error 403,C-0463,Technical,Escalate,High,0
+T-01170,"Great service, thank you",C-0141,Other,No action,Low,0
+T-01171,App crashes when I open payments,C-0485,Technical,Request info,Medium,0
+T-01172,please update my mobile number also app is slow,C-0358,Other,Request info,Low,1
+T-01173,Net banking login error 403,C-0264,Technical,Escalate,High,0
+T-01174,"KYC pending, account restricted please check urgently",C-0398,Account,Escalate,High,1
+T-01175,Increase my card limit,C-0172,Account,Request info,Low,0
+T-01176,App crashes when I open payments also app is slow,C-0364,Account,Request info,High,1
+T-01177,Close my savings account,C-0424,Account,Request info,Medium,0
+T-01178,"fee of ₹499 deducted again, please refund",C-0315,Billing,Refund,High,0
+T-01179,Please update my mobile number,C-0437,Account,Request info,Low,0
+T-01180,Unauthorised login alert on my account not sure whom to ask,C-0024,Account,Escalate,Critical,1
+T-01181,How do I give feedback?,C-0351,Other,No action,Low,0
+T-01182,What are branch timings on Saturday?,C-0095,Other,No action,Low,0
+T-01183,"Great service, thank you please check urgently",C-0174,Technical,No action,Low,1
+T-01184,Chargeback threat: duplicate debit of ₹499,C-0152,Billing,Escalate,Critical,0
+T-01185,How do I give feedback? also app is slow,C-0194,Account,No action,Medium,1
+T-01186,Net banking login error 403 please check urgently,C-0256,Technical,Escalate,High,1
+T-01187,"chargeback threat: duplicate debit of ₹2,500 please check urgently",C-0079,Billing,Escalate,Critical,1
+T-01188,How do I give feedback?,C-0388,Other,No action,Low,0
+T-01189,I was charged twice for a UPI payment,C-0457,Billing,Refund,High,0
+T-01190,OTP not arriving on my phone,C-0289,Technical,Request info,High,0
+T-01191,I was charged twice for my card fee,C-0326,Billing,Refund,High,0
+T-01192,Increase my card limit not sure whom to ask,C-0090,Account,Request info,Low,1
+T-01193,What are branch timings on Saturday?,C-0402,Other,No action,Low,0
+T-01194,Chargeback threat: duplicate debit of ₹499,C-0286,Billing,Escalate,Critical,0
+T-01195,"Great service, thank you",C-0298,Other,No action,Low,0
+T-01196,"Great service, thank you",C-0190,Other,No action,Low,0
+T-01197,Unauthorised login alert on my account,C-0329,Account,Escalate,Critical,0
+T-01198,Close my savings account,C-0466,Account,Request info,Medium,0
+T-01199,Interest charged wrongly on my loan EMI,C-0266,Billing,Request info,Medium,0
+T-01200,Interest charged wrongly on my loan EMI,C-0245,Billing,Request info,Medium,0
+T-01201,"Great service, thank you",C-0227,Other,No action,Low,0
+T-01202,otp not arriving on my phone,C-0490,Technical,Request info,High,0
+T-01203,"UPI transaction stuck in pending for ₹1,200",C-0024,Technical,Escalate,High,0
+T-01204,OTP not arriving on my phone,C-0455,Technical,Request info,High,0
+T-01205,Unauthorised login alert on my account,C-0329,Account,Escalate,Critical,0
+T-01206,OTP not arriving on my phone,C-0372,Technical,Request info,High,0
+T-01207,otp not arriving on my phone,C-0087,Technical,Request info,High,0
+T-01208,Need statement for last quarter,C-0491,Billing,No action,Low,0
+T-01209,Please update my mobile number,C-0076,Account,Request info,Low,0
+T-01210,Please update my mobile number,C-0393,Account,Request info,Low,0
+T-01211,App crashes when I open payments also app is slow,C-0385,Account,Request info,Medium,1
+T-01212,OTP not arriving on my phone,C-0426,Technical,Request info,High,0
+T-01213,UPI transaction stuck in pending for ₹99 also app is slow,C-0141,Technical,Escalate,High,1
+T-01214,"Great service, thank you",C-0055,Other,No action,Low,0
+T-01215,How do I give feedback?,C-0089,Other,No action,Low,0
+T-01216,OTP not arriving on my phone,C-0235,Technical,Request info,High,0
+T-01217,App crashes when I open payments also app is slow,C-0007,Other,Request info,Medium,1
+T-01218,"Fee of ₹2,500 deducted again, please refund",C-0289,Billing,Refund,High,0
+T-01219,Please update my mobile number,C-0295,Account,Request info,Low,0
+T-01220,"kyc pending, account restricted",C-0407,Account,Escalate,High,0
+T-01221,What are branch timings on Saturday?,C-0335,Other,No action,Low,0
+T-01222,How do I give feedback?,C-0278,Other,No action,Low,0
+T-01223,"Great service, thank you",C-0166,Other,No action,Low,0
+T-01224,How do I give feedback?,C-0488,Other,No action,Low,0
+T-01225,Net banking login error 403,C-0338,Technical,Escalate,High,0
+T-01226,"Great service, thank you",C-0271,Other,No action,Low,0
+T-01227,What are branch timings on Saturday?,C-0180,Other,No action,Low,0
+T-01228,"KYC pending, account restricted",C-0356,Account,Escalate,High,0
+T-01229,UPI transaction stuck in pending for ₹99,C-0159,Technical,Escalate,High,0
+T-01230,How do I give feedback?,C-0311,Other,No action,Low,0
+T-01231,I was charged twice for my card fee,C-0244,Billing,Refund,High,0
+T-01232,Chargeback threat: duplicate debit of ₹99,C-0237,Billing,Escalate,Critical,0
+T-01233,"Great service, thank you",C-0306,Other,No action,Low,0
+T-01234,App crashes when I open payments,C-0333,Technical,Request info,Medium,0
+T-01235,Need statement for last quarter,C-0012,Billing,No action,Low,0
+T-01236,Need statement for last quarter,C-0251,Billing,No action,Low,0
+T-01237,Please update my mobile number also app is slow,C-0125,Billing,Request info,Low,1
+T-01238,Net banking login error 403,C-0180,Technical,Escalate,High,0
+T-01239,"KYC pending, account restricted",C-0393,Account,Escalate,High,0
+T-01240,Chargeback threat: duplicate debit of ₹99,C-0289,Billing,Escalate,Critical,0
+T-01241,need statement for last quarter,C-0111,Billing,No action,Low,0
+T-01242,I was charged twice for the annual fee also app is slow,C-0264,Account,Refund,High,1
+T-01243,What are branch timings on Saturday?,C-0439,Other,No action,Low,0
+T-01244,otp not arriving on my phone,C-0319,Technical,Request info,High,0
+T-01245,I was charged twice for EMI also app is slow,C-0294,Billing,Refund,High,1
+T-01246,Increase my card limit,C-0113,Account,Request info,Low,0
+T-01247,"Great service, thank you",C-0058,Other,No action,Low,0
+T-01248,Interest charged wrongly on my loan EMI,C-0373,Billing,Request info,Medium,0
+T-01249,OTP not arriving on my phone,C-0235,Technical,Request info,High,0
+T-01250,close my savings account,C-0314,Account,Request info,Medium,0
+T-01251,Net banking login error 403,C-0323,Technical,Escalate,High,0
+T-01252,What are branch timings on Saturday?,C-0395,Other,No action,Low,0
+T-01253,"Great service, thank you",C-0239,Other,No action,Low,0
+T-01254,What are branch timings on Saturday?,C-0488,Other,No action,Low,0
+T-01255,UPI transaction stuck in pending for ₹499,C-0218,Technical,Escalate,High,0
+T-01256,OTP not arriving on my phone,C-0193,Technical,Request info,High,0
+T-01257,Increase my card limit,C-0328,Account,Request info,Low,0
+T-01258,chargeback threat: duplicate debit of ₹99,C-0112,Billing,Escalate,Critical,0
+T-01259,Need statement for last quarter,C-0002,Billing,No action,Low,0
+T-01260,Need statement for last quarter,C-0006,Billing,No action,Low,0
+T-01261,Unauthorised login alert on my account,C-0278,Account,Escalate,Critical,0
+T-01262,Unauthorised login alert on my account,C-0142,Account,Escalate,Critical,0
+T-01263,"Chargeback threat: duplicate debit of ₹8,400",C-0410,Billing,Escalate,Critical,0
+T-01264,"Great service, thank you",C-0102,Other,No action,Low,0
+T-01265,Net banking login error 403,C-0182,Technical,Escalate,High,0
+T-01266,Net banking login error 403,C-0424,Technical,Escalate,High,0
+T-01267,UPI transaction stuck in pending for ₹99,C-0294,Technical,Escalate,High,0
+T-01268,Need statement for last quarter,C-0294,Billing,No action,Low,0
+T-01269,Unauthorised login alert on my account,C-0149,Account,Escalate,Critical,0
+T-01270,OTP not arriving on my phone,C-0365,Technical,Request info,High,0
+T-01271,"KYC pending, account restricted",C-0039,Account,Escalate,High,0
+T-01272,OTP not arriving on my phone,C-0300,Technical,Request info,High,0
+T-01273,OTP not arriving on my phone,C-0283,Technical,Request info,High,0
+T-01274,"KYC pending, account restricted also app is slow",C-0040,Account,Escalate,Critical,1
+T-01275,Increase my card limit,C-0408,Account,Request info,Low,0
+T-01276,Unauthorised login alert on my account,C-0010,Account,Escalate,Critical,0
+T-01277,Net banking login error 403,C-0451,Technical,Escalate,High,0
+T-01278,Increase my card limit,C-0328,Account,Request info,Low,0
+T-01279,What are branch timings on Saturday?,C-0340,Other,No action,Low,0
+T-01280,What are branch timings on Saturday?,C-0392,Other,No action,Low,0
+T-01281,Net banking login error 403,C-0209,Technical,Escalate,High,0
+T-01282,Chargeback threat: duplicate debit of ₹499,C-0360,Billing,Escalate,Critical,0
+T-01283,How do I give feedback?,C-0461,Other,No action,Low,0
+T-01284,I was charged twice for EMI,C-0103,Billing,Refund,High,0
+T-01285,"Great service, thank you also app is slow",C-0183,Billing,No action,Medium,1
+T-01286,interest charged wrongly on my loan emi not sure whom to ask,C-0176,Billing,Request info,Medium,1
+T-01287,How do I give feedback?,C-0057,Other,No action,Low,0
+T-01288,app crashes when i open payments,C-0119,Technical,Request info,Medium,0
+T-01289,What are branch timings on Saturday? also app is slow,C-0399,Account,No action,Low,1
+T-01290,"Chargeback threat: duplicate debit of ₹1,200",C-0032,Billing,Escalate,Critical,0
+T-01291,what are branch timings on saturday?,C-0275,Other,No action,Low,0
+T-01292,"Great service, thank you not sure whom to ask",C-0488,Other,No action,Low,1
+T-01293,Increase my card limit,C-0414,Account,Request info,Low,0
+T-01294,OTP not arriving on my phone,C-0489,Technical,Request info,High,0
+T-01295,need statement for last quarter,C-0416,Billing,No action,Low,0
+T-01296,"chargeback threat: duplicate debit of ₹2,500",C-0494,Billing,Escalate,Critical,0
+T-01297,Increase my card limit,C-0072,Account,Request info,Low,0
+T-01298,Please update my mobile number,C-0040,Account,Request info,Low,0
+T-01299,How do I give feedback?,C-0102,Other,No action,Low,0
+T-01300,UPI transaction stuck in pending for ₹99,C-0238,Technical,Escalate,High,0
+T-01301,"Chargeback threat: duplicate debit of ₹2,500",C-0195,Billing,Escalate,Critical,0
+T-01302,"KYC pending, account restricted",C-0441,Account,Escalate,High,0
+T-01303,App crashes when I open payments,C-0258,Technical,Request info,Medium,0
+T-01304,OTP not arriving on my phone,C-0488,Technical,Request info,High,0
+T-01305,Net banking login error 403,C-0483,Technical,Escalate,High,0
+T-01306,what are branch timings on saturday? also app is slow,C-0145,Other,No action,Low,1
+T-01307,"KYC pending, account restricted",C-0072,Account,Escalate,High,0
+T-01308,How do I give feedback?,C-0366,Other,No action,Low,0
+T-01309,Interest charged wrongly on my loan EMI,C-0144,Billing,Request info,Medium,0
+T-01310,Chargeback threat: duplicate debit of ₹499,C-0068,Billing,Escalate,Critical,0
+T-01311,How do I give feedback? not sure whom to ask,C-0459,Other,No action,Low,1
+T-01312,OTP not arriving on my phone also app is slow,C-0007,Technical,Request info,High,1
+T-01313,Close my savings account,C-0264,Account,Request info,Medium,0
+T-01314,Increase my card limit,C-0075,Account,Request info,Low,0
+T-01315,"Great service, thank you",C-0061,Other,No action,Low,0
+T-01316,what are branch timings on saturday?,C-0066,Other,No action,Low,0
+T-01317,Close my savings account please check urgently,C-0201,Account,Request info,Medium,1
+T-01318,"KYC pending, account restricted",C-0252,Account,Escalate,High,0
+T-01319,Chargeback threat: duplicate debit of ₹99,C-0037,Billing,Escalate,Critical,0
+T-01320,Close my savings account,C-0490,Account,Request info,Medium,0
+T-01321,"Chargeback threat: duplicate debit of ₹8,400",C-0249,Billing,Escalate,Critical,0
+T-01322,Unauthorised login alert on my account,C-0129,Account,Escalate,Critical,0
+T-01323,Close my savings account,C-0443,Account,Request info,Medium,0
+T-01324,How do I give feedback?,C-0257,Other,No action,Low,0
+T-01325,"Great service, thank you",C-0444,Other,No action,Low,0
+T-01326,What are branch timings on Saturday?,C-0284,Other,No action,Low,0
+T-01327,I was charged twice for my card fee,C-0017,Billing,Refund,High,0
+T-01328,App crashes when I open payments,C-0441,Technical,Request info,Medium,0
+T-01329,"KYC pending, account restricted",C-0474,Account,Escalate,High,0
+T-01330,Net banking login error 403,C-0486,Technical,Escalate,High,0
+T-01331,"Chargeback threat: duplicate debit of ₹2,500",C-0459,Billing,Escalate,Critical,0
+T-01332,Need statement for last quarter,C-0252,Billing,No action,Low,0
+T-01333,Please update my mobile number,C-0011,Account,Request info,Low,0
+T-01334,How do I give feedback?,C-0400,Other,No action,Low,0
+T-01335,UPI transaction stuck in pending for ₹499 not sure whom to ask,C-0091,Technical,Escalate,Critical,1
+T-01336,Need statement for last quarter,C-0302,Billing,No action,Low,0
+T-01337,Net banking login error 403,C-0037,Technical,Escalate,High,0
+T-01338,Increase my card limit,C-0170,Account,Request info,Low,0
+T-01339,Need statement for last quarter,C-0120,Billing,No action,Low,0
+T-01340,"Fee of ₹8,400 deducted again, please refund",C-0465,Billing,Refund,High,0
+T-01341,Increase my card limit,C-0037,Account,Request info,Low,0
+T-01342,Increase my card limit,C-0258,Account,Request info,Low,0
+T-01343,"Great service, thank you",C-0404,Other,No action,Low,0
+T-01344,Chargeback threat: duplicate debit of ₹99,C-0344,Billing,Escalate,Critical,0
+T-01345,"UPI transaction stuck in pending for ₹8,400",C-0474,Technical,Escalate,High,0
+T-01346,Please update my mobile number,C-0038,Account,Request info,Low,0
+T-01347,Increase my card limit,C-0312,Account,Request info,Low,0
+T-01348,Interest charged wrongly on my loan EMI,C-0312,Billing,Request info,Medium,0
+T-01349,interest charged wrongly on my loan emi,C-0295,Billing,Request info,Medium,0
+T-01350,"UPI transaction stuck in pending for ₹2,500",C-0255,Technical,Escalate,High,0
+T-01351,Unauthorised login alert on my account,C-0365,Account,Escalate,Critical,0
+T-01352,"Great service, thank you",C-0194,Other,No action,Low,0
+T-01353,Increase my card limit,C-0452,Account,Request info,Low,0
+T-01354,"Great service, thank you",C-0111,Other,No action,Low,0
+T-01355,App crashes when I open payments,C-0316,Technical,Request info,Medium,0
+T-01356,Close my savings account,C-0476,Account,Request info,Medium,0
+T-01357,Net banking login error 403,C-0056,Technical,Escalate,High,0
+T-01358,Unauthorised login alert on my account also app is slow,C-0074,Account,Escalate,Critical,1
+T-01359,"Great service, thank you",C-0144,Other,No action,Low,0
+T-01360,App crashes when I open payments,C-0217,Technical,Request info,Medium,0
+T-01361,Please update my mobile number,C-0068,Account,Request info,Low,0
+T-01362,What are branch timings on Saturday? please check urgently,C-0063,Account,No action,Medium,1
+T-01363,"Fee of ₹499 deducted again, please refund",C-0222,Billing,Refund,High,0
+T-01364,Need statement for last quarter,C-0044,Billing,No action,Low,0
+T-01365,Interest charged wrongly on my loan EMI,C-0062,Billing,Request info,Medium,0
+T-01366,Unauthorised login alert on my account,C-0088,Account,Escalate,Critical,0
+T-01367,"Great service, thank you",C-0015,Other,No action,Low,0
+T-01368,What are branch timings on Saturday?,C-0158,Other,No action,Low,0
+T-01369,UPI transaction stuck in pending for ₹499,C-0433,Technical,Escalate,High,0
+T-01370,Interest charged wrongly on my loan EMI please check urgently,C-0070,Billing,Request info,Medium,1
+T-01371,"Great service, thank you",C-0282,Other,No action,Low,0
+T-01372,Please update my mobile number,C-0476,Account,Request info,Low,0
+T-01373,Unauthorised login alert on my account,C-0083,Account,Escalate,Critical,0
+T-01374,i was charged twice for my card fee,C-0263,Billing,Refund,High,0
+T-01375,I was charged twice for my card fee,C-0149,Billing,Refund,High,0
+T-01376,How do I give feedback?,C-0192,Other,No action,Low,0
+T-01377,App crashes when I open payments also app is slow,C-0248,Technical,Request info,Medium,1
+T-01378,I was charged twice for EMI,C-0297,Billing,Refund,High,0
+T-01379,Unauthorised login alert on my account,C-0058,Account,Escalate,Critical,0
+T-01380,How do I give feedback?,C-0132,Other,No action,Low,0
+T-01381,"Chargeback threat: duplicate debit of ₹2,500",C-0448,Billing,Escalate,Critical,0
+T-01382,close my savings account,C-0140,Account,Request info,Medium,0
+T-01383,"Great service, thank you",C-0383,Other,No action,Low,0
+T-01384,Close my savings account,C-0253,Account,Request info,Medium,0
+T-01385,"Great service, thank you",C-0089,Other,No action,Low,0
+T-01386,Close my savings account,C-0466,Account,Request info,Medium,0
+T-01387,App crashes when I open payments,C-0056,Technical,Request info,Medium,0
+T-01388,How do I give feedback?,C-0153,Other,No action,Low,0
+T-01389,Unauthorised login alert on my account,C-0471,Account,Escalate,Critical,0
+T-01390,What are branch timings on Saturday?,C-0259,Other,No action,Low,0
+T-01391,UPI transaction stuck in pending for ₹499,C-0106,Technical,Escalate,High,0
+T-01392,Unauthorised login alert on my account not sure whom to ask,C-0202,Technical,Escalate,Critical,1
+T-01393,UPI transaction stuck in pending for ₹499,C-0061,Technical,Escalate,High,0
+T-01394,App crashes when I open payments please check urgently,C-0257,Technical,Request info,Medium,1
+T-01395,UPI transaction stuck in pending for ₹99,C-0060,Technical,Escalate,High,0
+T-01396,App crashes when I open payments,C-0099,Technical,Request info,Medium,0
+T-01397,OTP not arriving on my phone,C-0331,Technical,Request info,High,0
+T-01398,"UPI transaction stuck in pending for ₹8,400",C-0342,Technical,Escalate,High,0
+T-01399,"Great service, thank you",C-0119,Other,No action,Low,0
+T-01400,"KYC pending, account restricted",C-0349,Account,Escalate,High,0
+T-01401,Unauthorised login alert on my account,C-0341,Account,Escalate,Critical,0
+T-01402,Increase my card limit,C-0202,Account,Request info,Low,0
+T-01403,Need statement for last quarter,C-0312,Billing,No action,Low,0
+T-01404,How do I give feedback?,C-0392,Other,No action,Low,0
+T-01405,I was charged twice for EMI,C-0493,Billing,Refund,High,0
+T-01406,Increase my card limit,C-0174,Account,Request info,Low,0
+T-01407,What are branch timings on Saturday?,C-0099,Other,No action,Low,0
+T-01408,Unauthorised login alert on my account please check urgently,C-0238,Account,Escalate,Critical,1
+T-01409,"upi transaction stuck in pending for ₹8,400",C-0447,Technical,Escalate,High,0
+T-01410,"UPI transaction stuck in pending for ₹2,500",C-0486,Technical,Escalate,High,0
+T-01411,Increase my card limit,C-0052,Account,Request info,Low,0
+T-01412,What are branch timings on Saturday?,C-0173,Other,No action,Low,0
+T-01413,How do I give feedback?,C-0467,Other,No action,Low,0
+T-01414,"Chargeback threat: duplicate debit of ₹1,200",C-0496,Billing,Escalate,Critical,0
+T-01415,I was charged twice for my card fee,C-0426,Billing,Refund,High,0
+T-01416,Close my savings account please check urgently,C-0058,Technical,Request info,Medium,1
+T-01417,Unauthorised login alert on my account,C-0055,Account,Escalate,Critical,0
+T-01418,How do I give feedback? also app is slow,C-0052,Other,No action,Low,1
+T-01419,"Chargeback threat: duplicate debit of ₹8,400",C-0118,Billing,Escalate,Critical,0
+T-01420,UPI transaction stuck in pending for ₹99,C-0117,Technical,Escalate,High,0
+T-01421,How do I give feedback?,C-0463,Other,No action,Low,0
+T-01422,"UPI transaction stuck in pending for ₹1,200",C-0358,Technical,Escalate,High,0
+T-01423,Need statement for last quarter,C-0401,Billing,No action,Low,0
+T-01424,"UPI transaction stuck in pending for ₹2,500",C-0402,Technical,Escalate,High,0
+T-01425,please update my mobile number,C-0498,Account,Request info,Low,0
+T-01426,App crashes when I open payments,C-0025,Technical,Request info,Medium,0
+T-01427,"chargeback threat: duplicate debit of ₹8,400",C-0441,Billing,Escalate,Critical,0
+T-01428,"Great service, thank you",C-0429,Other,No action,Low,0
+T-01429,Net banking login error 403,C-0258,Technical,Escalate,High,0
+T-01430,how do i give feedback?,C-0065,Other,No action,Low,0
+T-01431,App crashes when I open payments,C-0104,Technical,Request info,Medium,0
+T-01432,"Chargeback threat: duplicate debit of ₹1,200",C-0344,Billing,Escalate,Critical,0
+T-01433,"Great service, thank you",C-0063,Other,No action,Low,0
+T-01434,OTP not arriving on my phone,C-0124,Technical,Request info,High,0
+T-01435,"Great service, thank you",C-0263,Other,No action,Low,0
+T-01436,increase my card limit,C-0330,Account,Request info,Low,0
+T-01437,"Fee of ₹8,400 deducted again, please refund",C-0119,Billing,Refund,High,0
+T-01438,OTP not arriving on my phone,C-0193,Technical,Request info,High,0
+T-01439,Net banking login error 403,C-0396,Technical,Escalate,High,0
+T-01440,Net banking login error 403,C-0266,Technical,Escalate,High,0
+T-01441,Need statement for last quarter,C-0327,Billing,No action,Low,0
+T-01442,what are branch timings on saturday?,C-0170,Other,No action,Low,0
+T-01443,close my savings account,C-0322,Account,Request info,Medium,0
+T-01444,UPI transaction stuck in pending for ₹99,C-0382,Technical,Escalate,High,0
+T-01445,unauthorised login alert on my account,C-0051,Account,Escalate,Critical,0
+T-01446,"Great service, thank you",C-0234,Other,No action,Low,0
+T-01447,Please update my mobile number,C-0174,Account,Request info,Low,0
+T-01448,how do i give feedback? not sure whom to ask,C-0051,Billing,No action,Low,1
+T-01449,App crashes when I open payments,C-0481,Technical,Request info,Medium,0
+T-01450,"fee of ₹1,200 deducted again, please refund",C-0003,Billing,Refund,High,0
+T-01451,Please update my mobile number,C-0146,Account,Request info,Low,0
+T-01452,I was charged twice for the annual fee,C-0431,Billing,Refund,High,0
+T-01453,UPI transaction stuck in pending for ₹99,C-0136,Technical,Escalate,High,0
+T-01454,Need statement for last quarter also app is slow,C-0106,Account,No action,Medium,1
+T-01455,Interest charged wrongly on my loan EMI,C-0249,Billing,Request info,Medium,0
+T-01456,Chargeback threat: duplicate debit of ₹499,C-0357,Billing,Escalate,Critical,0
+T-01457,"chargeback threat: duplicate debit of ₹1,200",C-0151,Billing,Escalate,Critical,0
+T-01458,OTP not arriving on my phone,C-0342,Technical,Request info,High,0
+T-01459,Need statement for last quarter please check urgently,C-0157,Other,No action,Low,1
+T-01460,How do I give feedback? also app is slow,C-0028,Other,No action,Medium,1
+T-01461,Unauthorised login alert on my account,C-0376,Account,Escalate,Critical,0
+T-01462,Interest charged wrongly on my loan EMI please check urgently,C-0242,Billing,Request info,Medium,1
+T-01463,OTP not arriving on my phone,C-0452,Technical,Request info,High,0
+T-01464,Increase my card limit not sure whom to ask,C-0155,Billing,Request info,Low,1
+T-01465,i was charged twice for a upi payment,C-0453,Billing,Refund,High,0
+T-01466,OTP not arriving on my phone,C-0488,Technical,Request info,High,0
+T-01467,Unauthorised login alert on my account,C-0355,Account,Escalate,Critical,0
+T-01468,Net banking login error 403,C-0023,Technical,Escalate,High,0
+T-01469,Please update my mobile number,C-0471,Account,Request info,Low,0
+T-01470,Please update my mobile number,C-0451,Account,Request info,Low,0
+T-01471,"chargeback threat: duplicate debit of ₹1,200",C-0315,Billing,Escalate,Critical,0
+T-01472,How do I give feedback? please check urgently,C-0142,Billing,No action,Medium,1
+T-01473,I was charged twice for EMI please check urgently,C-0076,Other,Refund,High,1
+T-01474,close my savings account,C-0463,Account,Request info,Medium,0
+T-01475,"Great service, thank you",C-0310,Other,No action,Low,0
+T-01476,increase my card limit,C-0332,Account,Request info,Low,0
+T-01477,Net banking login error 403,C-0308,Technical,Escalate,High,0
+T-01478,App crashes when I open payments,C-0265,Technical,Request info,Medium,0
+T-01479,OTP not arriving on my phone,C-0125,Technical,Request info,High,0
+T-01480,Increase my card limit,C-0228,Account,Request info,Low,0
+T-01481,Interest charged wrongly on my loan EMI,C-0086,Billing,Request info,Medium,0
+T-01482,How do I give feedback? also app is slow,C-0450,Other,No action,Medium,1
+T-01483,"Great service, thank you please check urgently",C-0422,Other,No action,Low,1
+T-01484,Please update my mobile number,C-0322,Account,Request info,Low,0
+T-01485,how do i give feedback?,C-0075,Other,No action,Low,0
+T-01486,How do I give feedback?,C-0058,Other,No action,Low,0
+T-01487,OTP not arriving on my phone,C-0133,Technical,Request info,High,0
+T-01488,Need statement for last quarter not sure whom to ask,C-0112,Billing,No action,Low,1
+T-01489,Net banking login error 403 not sure whom to ask,C-0115,Technical,Escalate,High,1
+T-01490,"UPI transaction stuck in pending for ₹1,200",C-0012,Technical,Escalate,High,0
+T-01491,"Chargeback threat: duplicate debit of ₹2,500",C-0147,Billing,Escalate,Critical,0
+T-01492,Please update my mobile number,C-0209,Account,Request info,Low,0
+T-01493,Please update my mobile number please check urgently,C-0026,Account,Request info,Medium,1
+T-01494,OTP not arriving on my phone,C-0152,Technical,Request info,High,0
+T-01495,Close my savings account,C-0088,Account,Request info,Medium,0
+T-01496,App crashes when I open payments,C-0138,Technical,Request info,Medium,0
+T-01497,I was charged twice for my card fee also app is slow,C-0296,Billing,Refund,High,1
+T-01498,How do I give feedback?,C-0426,Other,No action,Low,0
+T-01499,Unauthorised login alert on my account,C-0079,Account,Escalate,Critical,0
+T-01500,"Chargeback threat: duplicate debit of ₹8,400",C-0408,Billing,Escalate,Critical,0

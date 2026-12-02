@@ -1,0 +1,111 @@
+{
+  "decision": {
+    "question": "What should we do with this event?",
+    "options": [
+      {
+        "id": "A",
+        "label": "Approve",
+        "description": "Routine, consistent with the customer history, no risk signals"
+      },
+      {
+        "id": "B",
+        "label": "Review",
+        "description": "Ambiguous or mixed signals; a human should look"
+      },
+      {
+        "id": "C",
+        "label": "Block",
+        "description": "Strong fraud indicators; stop the payment"
+      }
+    ]
+  },
+  "department": {
+    "question": "Which department should handle it?",
+    "options": [
+      {
+        "id": "A",
+        "label": "Billing",
+        "description": "Charges, fees, refunds, statements"
+      },
+      {
+        "id": "B",
+        "label": "Technical",
+        "description": "App, OTP, login, stuck payments"
+      },
+      {
+        "id": "C",
+        "label": "Account",
+        "description": "KYC, limits, profile, account security"
+      },
+      {
+        "id": "D",
+        "label": "Other",
+        "description": "Feedback, general queries"
+      }
+    ]
+  },
+  "action": {
+    "question": "What action is required?",
+    "options": [
+      {
+        "id": "A",
+        "label": "No action"
+      },
+      {
+        "id": "B",
+        "label": "Request info"
+      },
+      {
+        "id": "C",
+        "label": "Escalate"
+      },
+      {
+        "id": "D",
+        "label": "Refund"
+      }
+    ]
+  },
+  "urgency": {
+    "question": "How urgent is it?",
+    "scale": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ]
+  },
+  "severity": {
+    "question": "How severe is the risk of this transaction?",
+    "scale": [
+      "Low",
+      "Moderate",
+      "High",
+      "Critical"
+    ]
+  },
+  "anomaly": {
+    "question": "Given the customer baseline, is this event normal?",
+    "options": [
+      {
+        "id": "A",
+        "label": "Normal"
+      },
+      {
+        "id": "B",
+        "label": "Unusual"
+      },
+      {
+        "id": "C",
+        "label": "Suspicious"
+      },
+      {
+        "id": "D",
+        "label": "Insufficient information"
+      }
+    ]
+  },
+  "is_fraud": {
+    "statement": "This transaction is fraudulent.",
+    "type": "yes_no"
+  }
+}

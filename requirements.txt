@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit>=1.40
+plotly
+pandas
+numpy
+scikit-learn
+requests
+httpx
+pytest
+# Real model (needs Hugging Face access for the weights on first use):
+laya

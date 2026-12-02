@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#f4f4f5;color:#18181b;font:13.5px/1.4 "Source Sans Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+.num{font-variant-numeric:tabular-nums}.mut{color:#52525b}.wrap{display:flex;flex-direction:column;gap:12px;padding:2px}
+.card{background:#fff;border:1px solid #e4e4e7;border-radius:12px;padding:12px 16px}
+h3{margin:0 0 8px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:#52525b;font-weight:600}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{flex:1}
+button{font:inherit;border:1px solid #d4d4d8;background:#fff;border-radius:8px;padding:6px 14px;cursor:pointer;color:#18181b}button:hover{border-color:#18181b}
+button.on{background:#18181b;color:#fff;border-color:#18181b}button.go{background:#18181b;color:#fff;border-color:#18181b;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.k{background:#fff;border:1px solid #e4e4e7;border-radius:12px;padding:10px 14px}
+.k span{display:block;color:#52525b;font-size:12px}.k b{font-size:24px;font-weight:600}.k small{display:block;color:#71717a;font-size:11.5px}
+.k.hero{background:#18181b;color:#fff;border-color:#18181b}.k.hero span,.k.hero small{color:#a1a1aa}
+canvas{width:100%;height:330px;display:block}
+.lg{display:flex;gap:16px;flex-wrap:wrap;color:#52525b;font-size:12px;margin-top:6px}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.res{background:#18181b;color:#fff;border-radius:12px;padding:12px 16px;font-size:14.5px;display:none}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><div class="wrap">
+<div class="card"><div class="bar"><b>Attack type</b>
+ <button data-k="testing" class="on">Card testing</button><button data-k="takeover">Account takeover</button><button data-k="mule">Mule ring</button>
+ <span class="sp"></span><button class="go" id="go">▶ Run drill</button></div>
+ <div class="mut" id="desc" style="margin-top:8px"></div></div>
+<div class="card" style="border-left:4px solid #18181b"><h3>What is happening</h3><div id="now" style="font-size:15px">Press Run drill. A minute of normal traffic plays at 3× speed, then an attack hits.</div></div>
+<div class="kpis">
+ <div class="k hero"><span>Attack payments</span><b class="num" id="s-n">0</b><small id="s-t">drill not started</small></div>
+ <div class="k"><span>Stopped or held</span><b class="num" id="s-c">0</b><small>blocked, investigated or reviewed</small></div>
+ <div class="k"><span>Slipped through</span><b class="num" id="s-m">0</b><small>approved by mistake</small></div>
+ <div class="k"><span>Money protected</span><b class="num" id="s-ms">₹0</b><small>in stopped payments</small></div>
+ <div class="k"><span>Money lost</span><b class="num" id="s-ml">₹0</b><small>in approved payments</small></div>
+ <div class="k"><span>First caught after</span><b class="num" id="s-f">–</b><small>seconds from attack start</small></div>
+</div>
+<div class="card"><h3>One minute of traffic</h3><canvas id="cv"></canvas>
+ <div class="lg"><span><i style="background:#d4d4d8"></i>Approved</span><span><i style="background:#a1a1aa"></i>Investigated</span><span><i style="background:#52525b"></i>Sent to a person</span><span><i style="background:#09090b"></i>Blocked</span><span>◯ ring = attack payment</span><span>✕ = slipped through</span></div></div>
+<div class="mut">How to read the chart: each dot is a payment (higher = bigger amount). Large outlined dots are attack payments; ✕ means Jev approved it by mistake.</div>
+<div class="res" id="res"></div>
+</div>
+<script>
+const CFG=__CFG__;
+/*ENGINE*/
+const ATK={testing:['Card testing','A stolen card is probed with a burst of tiny payments, then a large one.',8],takeover:['Account takeover','Large night-time transfers to new payees from an unusual location.',1.5],mule:['Mule ring','Many payments just under typical limits, each to a different new payee.',4]};
+let kind='testing',run=null,raf=0;
+const $=id=>document.getElementById(id),DUR=60,A0=15,A1=35,SPEED=3;
+function setKind(k){kind=k;document.querySelectorAll('[data-k]').forEach(b=>b.classList.toggle('on',b.dataset.k===k));$('desc').textContent=ATK[k][1]+' The attack runs from second '+A0+' to '+A1+', mixed into normal traffic.'}
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{setKind(b.dataset.k);build();draw(0)});
+function build(){R=seeded(7+kind.length);const ev=[];
+  for(let t=0;t<DUR;){t+=-Math.log(1-rnd())/5;if(t<DUR){const a=makeTx('normal');a.fraud=false;ev.push({t,a,atk:false,d:jev(a)})}}
+  const rate=ATK[kind][2];let n=0;for(let t=A0;t<A1;){t+=-Math.log(1-rnd())/rate;if(t<A1){const a=makeTx(kind);ev.push({t,a,atk:true,d:null});n++}}
+  if(kind==='testing'){const atk=ev.filter(e=>e.atk);atk.slice(-5).forEach(e=>e.a.amt=25000)}
+  ev.filter(e=>e.atk).forEach(e=>e.d=jev(e.a));R=Math.random;ev.sort((x,y)=>x.t-y.t);run={ev,T:0,done:false,started:false};stats(0)}
+function stats(T){const at=run.ev.filter(e=>e.atk&&e.t<=T),st=at.filter(e=>e.d.o!=='approve'),sl=at.filter(e=>e.d.o==='approve');
+  $('s-n').textContent=at.length;$('s-c').textContent=st.length;$('s-m').textContent=sl.length;
+  $('s-ms').textContent=inr(st.reduce((s,e)=>s+e.a.amt,0));$('s-ml').textContent=inr(sl.reduce((s,e)=>s+e.a.amt,0));
+  const f=st[0];$('s-f').textContent=f?(f.t-A0).toFixed(1)+' s':'–';$('s-t').textContent=run.started?(T>=DUR?'drill complete':'t = '+T.toFixed(0)+' s'):'drill not started';return{at,st,sl}}
+function narrate(T){const {at,st,sl}=stats(T);let m;
+  if(!run.started)return;
+  if(T<A0)m=`Normal traffic. Jev is approving everyday payments and holding the odd unusual one. The attack starts at ${A0} s.`;
+  else if(T<A1){const first=st[0];m=`<b>Attack under way.</b> ${at.length} attack payments so far; Jev has stopped or held ${st.length}`+(sl.length?` and ${sl.length} got through (marked ✕ on the chart).`:'.')+(first?` First one caught ${(first.t-A0).toFixed(1)} s after it began.`:' None caught yet.')}
+  else if(T<DUR)m=`Attack over. Jev stopped or held ${st.length} of ${at.length} attack payments. Traffic is back to normal.`;
+  else m='Drill complete. See the summary below.';
+  $('now').innerHTML=m}
+function draw(T){const cv=$('cv'),dpr=devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;if(cv.width!==W*dpr){cv.width=W*dpr;cv.height=H*dpr}
+  const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);const L=52,B=24,Tp=8,Rr=10,X=t=>L+(W-L-Rr)*t/DUR,Y=a=>Tp+(H-B-Tp)*(1-Math.log10(Math.max(1,a))/5.7);
+  c.fillStyle='#f4f4f5';c.fillRect(X(A0),Tp,X(A1)-X(A0),H-B-Tp);c.font='11px system-ui';c.fillStyle='#71717a';c.strokeStyle='#e4e4e7';c.lineWidth=1;
+  [1,10,100,1000,10000,100000].forEach(v=>{const y=Y(v);c.beginPath();c.moveTo(L,y);c.lineTo(W-Rr,y);c.stroke();c.textAlign='right';c.fillText(v>=100000?'₹1 L':'₹'+v.toLocaleString('en-IN'),L-6,y+4)});
+  c.textAlign='center';for(let t=0;t<=60;t+=10)c.fillText(t+' s',X(t),H-8);c.textAlign='left';c.fillText('attack window',X(A0)+4,Tp+12);
+  for(const e of run.ev){if(e.t>T)continue;const x=X(e.t),y=Y(e.a.amt),col=SH[e.d.o];
+    if(!e.atk){c.globalAlpha=.8;c.fillStyle=col;c.beginPath();c.arc(x,y,2.6,0,7);c.fill();c.globalAlpha=1}
+    else{const age=T-e.t,pulse=age<.8?(1-age/.8)*7:0;c.beginPath();c.arc(x,y,5+pulse,0,7);c.fillStyle=col;c.fill();c.lineWidth=2;c.strokeStyle='#18181b';c.stroke();
+      if(e.d.o==='approve'){c.strokeStyle='#18181b';c.beginPath();c.moveTo(x-3,y-3);c.lineTo(x+3,y+3);c.moveTo(x+3,y-3);c.lineTo(x-3,y+3);c.stroke()}}}
+  const x=X(T);c.strokeStyle='#18181b';c.lineWidth=1;c.setLineDash([3,4]);c.beginPath();c.moveTo(x,Tp);c.lineTo(x,H-B);c.stroke();c.setLineDash([])}
+function finish(){const {at,st,sl}=stats(DUR),r=$('res');r.style.display='block';const pct=at.length?Math.round(100*st.length/at.length):0;
+  r.innerHTML=`<b>${ATK[kind][0]}: Jev stopped or held ${st.length} of ${at.length} attack payments (${pct}%).</b> `+(sl.length?`${sl.length} slipped through, ${inr(sl.reduce((s,e)=>s+e.a.amt,0))} lost. Try lowering "Ask a person when Jev is less sure than" in the sidebar rules to hold more, or run the Rules what-if to see the cost in team workload.`:`Nothing slipped through. ${inr(st.reduce((s,e)=>s+e.a.amt,0))} was protected.`)}
+function play(){cancelAnimationFrame(raf);$('res').style.display='none';build();run.started=true;let last=performance.now();
+  (function f(n){run.T=Math.min(DUR,run.T+(n-last)/1000*SPEED);last=n;draw(run.T);narrate(run.T);if(run.T<DUR)raf=requestAnimationFrame(f);else{run.done=true;finish()}})(last)}
+$('go').onclick=play;setKind('testing');build();draw(0);addEventListener('resize',()=>draw(run.T));
+</script></body></html>
