@@ -19,7 +19,7 @@ The default `auto` mode connects to Laya and visibly falls back to the offline s
 - **Payments:** separate review, blocked, and approved queues; Laya decision checks, counterfactual analysis, customer history, and saved reviewer actions.
 - **Ticket desk:** payment, card safety, loans, and customer-support queues; Laya department/action/urgency suggestions with confidence, accept/reject/escalate/reroute/note actions, and customer history.
 - **Blocked:** blocked-payment reasons, customer profiles and history, release notes, and account watch/hold/freeze/contact actions.
-- **Simulator:** synthetic transaction stream at 3–50 items per second, selectable traffic profiles, review capacity, outcomes, and a Laya decision check for a sample case. The single flow control is in the sidebar.
+- **Transaction flow:** start and pause the shared synthetic payment stream from the sidebar, with traffic profile, rate, and clear-session controls under Transaction flow settings. Overview shows the same live decisions and route counts.
 - **Reports and learning:** daily summaries, three reference versions, candidate training, approval, rollback, feedback, and CSV tools.
 - **Audit log:** durable human action history with filters and CSV export.
 
